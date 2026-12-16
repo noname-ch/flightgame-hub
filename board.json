@@ -50,7 +50,7 @@
         {"name": "Clouds drift with the local wind", "web": "no", "fly": "no", "rust": "done"},
         {"name": "Steady clouds (no wobble or grain)", "web": "na", "fly": "na", "rust": "done"},
         {"name": "Dark solid window glass, cabin windows on every model", "web": "done", "fly": "done", "rust": "no"},
-        {"name": "Photo mode (F9): own light, weather, lens, pictures up to 6K", "web": "done", "fly": "no", "rust": "no"}
+        {"name": "Photo mode (F9): own light, weather, lens, pictures up to 6K", "web": "done", "fly": "doing", "rust": "doing"}
       ]
     },
     {
