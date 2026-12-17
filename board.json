@@ -54,7 +54,8 @@
         {"name": "Photo mode (F9): own light, weather, lens, pictures up to 6K", "web": "done", "fly": "done", "rust": "done"},
         {"name": "Houses by what they are: old towns, modern homes, flats, offices, skyscrapers, halls", "web": "no", "fly": "no", "rust": "doing"},
         {"name": "Photo mode: realistic trees and grass", "web": "no", "fly": "no", "rust": "doing"},
-        {"name": "Realistic lighting: sky reflections on the planes, true-colour ground, no clipped snow", "web": "no", "fly": "no", "rust": "doing"}
+        {"name": "Realistic lighting: sky reflections on the planes, true-colour ground, no clipped snow", "web": "no", "fly": "no", "rust": "doing"},
+        {"name": "Liveries painted after real photos, glossy and metal paint with reflections", "web": "done", "fly": "no", "rust": "no"}
       ]
     },
     {
@@ -288,7 +289,8 @@
         {"plane": "A350-900", "name": "Fly it yourself", "web": "na", "fly": "done", "rust": "done"},
         {"plane": "A350-900", "name": "Realistic 3D cockpit", "web": "na", "fly": "done", "rust": "done"},
         {"plane": "A350-900", "name": "Working buttons and systems", "web": "na", "fly": "done", "rust": "done"},
-        {"plane": "A350-900", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "done", "rust": "no"}
+        {"plane": "A350-900", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "done", "rust": "no"},
+        {"plane": "A350-900", "name": "Own detailed 3D model with turning fans", "web": "done", "fly": "no", "rust": "no"}
       ]
     },
     {
