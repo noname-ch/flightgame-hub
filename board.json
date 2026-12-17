@@ -45,6 +45,7 @@
         {"name": "Aircraft position lights, beacons, strobes, landing lights (wing tip lights bend with the wing)", "web": "done", "fly": "done", "rust": "done"},
         {"name": "Buildings in every town and city", "web": "done", "fly": "unknown", "rust": "done"},
         {"name": "Forests with trees", "web": "no", "fly": "no", "rust": "done"},
+        {"name": "Local weather: single solid storms, patches of cloud, rain and fog", "web": "done", "fly": "done", "rust": "done"},
         {"name": "Cheap cloud style (Puffs)", "web": "no", "fly": "no", "rust": "done"},
         {"name": "Rain and snow drops on the windscreen and camera", "web": "no", "fly": "no", "rust": "done"},
         {"name": "Clouds drift with the local wind", "web": "no", "fly": "no", "rust": "done"},
