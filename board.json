@@ -53,7 +53,8 @@
         {"name": "Dark solid window glass, cabin windows on every model", "web": "done", "fly": "done", "rust": "no"},
         {"name": "Photo mode (F9): own light, weather, lens, pictures up to 6K", "web": "done", "fly": "done", "rust": "done"},
         {"name": "Houses by what they are: old towns, modern homes, flats, offices, skyscrapers, halls", "web": "no", "fly": "no", "rust": "doing"},
-        {"name": "Photo mode: realistic trees and grass", "web": "no", "fly": "no", "rust": "doing"}
+        {"name": "Photo mode: realistic trees and grass", "web": "no", "fly": "no", "rust": "doing"},
+        {"name": "Realistic lighting: sky reflections on the planes, true-colour ground, no clipped snow", "web": "no", "fly": "no", "rust": "doing"}
       ]
     },
     {
