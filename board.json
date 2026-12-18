@@ -1445,6 +1445,16 @@
         {"plane": "Vickers VC10", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Vickers VC10", "name": "Fly it yourself", "web": "na", "fly": "no", "rust": "no"}
       ]
+    },
+    {
+      "name": "McDonnell Douglas F-15C Eagle",
+      "section": "Aircraft",
+      "family": "Military",
+      "features": [
+        {"plane": "McDonnell Douglas F-15C Eagle", "name": "In the game: 3D model in its own paint", "web": "na", "fly": "doing", "rust": "doing", "note": "flyable only, not in the airline game"},
+        {"plane": "McDonnell Douglas F-15C Eagle", "name": "Fly it yourself", "web": "na", "fly": "doing", "rust": "doing"},
+        {"plane": "McDonnell Douglas F-15C Eagle", "name": "Afterburner flames", "web": "na", "fly": "doing", "rust": "doing"}
+      ]
     }
   ]
 }
