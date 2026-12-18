@@ -60,7 +60,9 @@
         {"name": "Real sunset and dusk: the sky fades slowly, hills lit only where they see the sun", "web": "no", "fly": "no", "rust": "done"},
         {"name": "Photo mode: grass distance, density and height, leaning with the wind", "web": "no", "fly": "no", "rust": "done"},
         {"name": "Wet runways with reflections, water thrown up by tyres and engines", "web": "no", "fly": "no", "rust": "done"},
-        {"name": "Detailed runway and apron surfaces (asphalt, concrete, rubber marks)", "web": "no", "fly": "no", "rust": "done"}
+        {"name": "Detailed runway and apron surfaces (asphalt, concrete, rubber marks)", "web": "no", "fly": "no", "rust": "done"},
+        {"name": "Light streaks on wet runways, halos in the rain", "web": "no", "fly": "no", "rust": "done"},
+        {"name": "Rain and fog on the wings (drips, wingtip spray, fog over the wing)", "web": "no", "fly": "no", "rust": "done"}
       ]
     },
     {
