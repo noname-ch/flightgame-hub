@@ -1452,9 +1452,9 @@
       "section": "Aircraft",
       "family": "Military",
       "features": [
-        {"plane": "McDonnell Douglas F-15C Eagle", "name": "In the game: 3D model in its own paint", "web": "na", "fly": "doing", "rust": "doing", "note": "flyable only, not in the airline game"},
-        {"plane": "McDonnell Douglas F-15C Eagle", "name": "Fly it yourself", "web": "na", "fly": "doing", "rust": "doing"},
-        {"plane": "McDonnell Douglas F-15C Eagle", "name": "Afterburner flames", "web": "na", "fly": "doing", "rust": "doing"}
+        {"plane": "McDonnell Douglas F-15C Eagle", "name": "In the game: 3D model in its own paint", "web": "na", "fly": "done", "rust": "done", "note": "flyable only, not in the airline game"},
+        {"plane": "McDonnell Douglas F-15C Eagle", "name": "Fly it yourself", "web": "na", "fly": "done", "rust": "done"},
+        {"plane": "McDonnell Douglas F-15C Eagle", "name": "Afterburner flames", "web": "na", "fly": "done", "rust": "done"}
       ]
     }
   ]
