@@ -90,8 +90,10 @@
         {"name": "Stalls by the physics: the lift breaks away and it falls, nose and wing drop by themselves", "web": "na", "fly": "done", "rust": "done"},
         {"name": "ND mode/range knobs and VOR/ADF arrow switches on the 3D EFIS panel (A320, A330, A340)", "web": "na", "fly": "done", "rust": "done"},
         {"name": "ND airport map at ZOOM in real OANS colours, TERR ON ND switch, each pilot's own EFIS (A320, A330, A340 and the others)", "web": "na", "fly": "done", "rust": "done"},
-        {"name": "A350 cockpit: the A320's 3D FCU, EFIS and MCDUs; a map with its own settings on the side screens", "web": "na", "fly": "done", "rust": "done"},
-        {"name": "A350 cockpit: walls, seats and consoles from a free 3D model, coloured", "web": "na", "fly": "done", "rust": "done"},
+        {"name": "A350 cockpit: its own front panels with screwed plates and 3D knobs; a map with its own settings on the side screens", "web": "na", "fly": "done", "rust": "done"},
+        {"name": "A350 cockpit: cabin with 3D seats, pedals, sidesticks and side windows that open", "web": "na", "fly": "done", "rust": "done"},
+        {"name": "A350 cockpit: pedestal with keyboards, radio panels and screens that work", "web": "na", "fly": "done", "rust": "done"},
+        {"name": "A350 cockpit: tablet with flight info, checklists and events (failures, crashes)", "web": "na", "fly": "done", "rust": "done"},
         {"name": "Windshield charm sways in flight and shakes on touchdown", "web": "na", "fly": "done", "rust": "done"},
         {"name": "Satellite picture under the ND map and the airport map (SAT button)", "web": "na", "fly": "no", "rust": "done"}
       ]
