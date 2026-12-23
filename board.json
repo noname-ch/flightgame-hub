@@ -68,7 +68,8 @@
         {"name": "Rain and fog on the wings (drips, wingtip spray, fog over the wing)", "web": "no", "fly": "no", "rust": "done"},
         {"name": "Title screen and mission pictures taken in the game", "web": "done", "fly": "na", "rust": "done"},
         {"name": "Films from the game behind the main menu", "web": "done", "fly": "na", "rust": "done"},
-        {"name": "One look: same menu, colours and fonts in the web game and the Rust app", "web": "done", "fly": "na", "rust": "done"}
+        {"name": "One look: same menu, colours and fonts in the web game and the Rust app", "web": "done", "fly": "na", "rust": "done"},
+        {"name": "Landing gear with real doors, folding legs and hydraulics (A318, A319, A320, A320neo, A350)", "web": "done", "fly": "done", "rust": "done"}
       ]
     },
     {
