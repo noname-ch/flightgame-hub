@@ -95,7 +95,8 @@
         {"name": "A350 cockpit: pedestal with keyboards, radio panels and screens that work", "web": "na", "fly": "done", "rust": "done"},
         {"name": "A350 cockpit: tablet with flight info, checklists and events (failures, crashes)", "web": "na", "fly": "done", "rust": "done"},
         {"name": "Windshield charm sways in flight and shakes on touchdown", "web": "na", "fly": "done", "rust": "done"},
-        {"name": "Satellite picture under the ND map and the airport map (SAT button)", "web": "na", "fly": "no", "rust": "done"}
+        {"name": "Satellite picture under the ND map and the airport map (SAT button)", "web": "na", "fly": "no", "rust": "done"},
+        {"name": "A350 cockpit: layout, windows, colours and pilots' view matched to photos of the real one", "web": "na", "fly": "done", "rust": "done"}
       ]
     },
     {
