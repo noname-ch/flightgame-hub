@@ -27,7 +27,8 @@
         {"name": "Profit table per route", "web": "no", "fly": "na", "rust": "no", "note": "ROADMAP"},
         {"name": "Real-world weather: real climate and seasons, fronts, hurricanes, live weather", "web": "done", "fly": "no", "rust": "done"},
         {"name": "Weather window (F4): set the weather in one area, any time, also mid flight", "web": "done", "fly": "no", "rust": "done"},
-        {"name": "Main menu with three modes: Fly it yourself, Tycoon and Missions", "web": "done", "fly": "na", "rust": "no"}
+        {"name": "Main menu with three modes: Fly it yourself, Tycoon and Missions", "web": "done", "fly": "na", "rust": "done"},
+        {"name": "Several airlines side by side: load, copy, rename, import, export, delete with undo", "web": "no", "fly": "na", "rust": "done"}
       ]
     },
     {
@@ -65,7 +66,9 @@
         {"name": "Detailed runway and apron surfaces (asphalt, concrete, rubber marks)", "web": "no", "fly": "no", "rust": "done"},
         {"name": "Light streaks on wet runways, halos in the rain", "web": "no", "fly": "no", "rust": "done"},
         {"name": "Rain and fog on the wings (drips, wingtip spray, fog over the wing)", "web": "no", "fly": "no", "rust": "done"},
-        {"name": "Title screen and mission pictures taken in the game", "web": "done", "fly": "na", "rust": "no"}
+        {"name": "Title screen and mission pictures taken in the game", "web": "done", "fly": "na", "rust": "done"},
+        {"name": "Films from the game behind the main menu", "web": "done", "fly": "na", "rust": "done"},
+        {"name": "One look: same menu, colours and fonts in the web game and the Rust app", "web": "done", "fly": "na", "rust": "done"}
       ]
     },
     {
@@ -99,8 +102,8 @@
         {"name": "Windshield charm sways in flight and shakes on touchdown", "web": "done", "fly": "done", "rust": "done"},
         {"name": "Satellite picture under the ND map and the airport map (SAT button)", "web": "no", "fly": "no", "rust": "done"},
         {"name": "A350 cockpit: layout, windows, colours and pilots' view matched to photos of the real one", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Missions: 15 flights with goals and stars (short strips, storms, mountains, emergencies)", "web": "done", "fly": "no", "rust": "no"},
-        {"name": "Missions: gusts and strong crosswinds down to the runway, fog, 3D forests, gates to fly through", "web": "done", "fly": "no", "rust": "no"}
+        {"name": "Missions: 15 flights with goals and stars (short strips, storms, mountains, emergencies)", "web": "done", "fly": "no", "rust": "done"},
+        {"name": "Missions: gusts and strong crosswinds down to the runway, fog, 3D forests, gates to fly through", "web": "done", "fly": "no", "rust": "done"}
       ]
     },
     {
@@ -242,7 +245,7 @@
       "family": "Airbus A330 / A340",
       "features": [
         {"plane": "A330-200", "name": "In the game: 3D model and liveries", "web": "done", "fly": "done", "rust": "done"},
-        {"plane": "A330-200", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "no"},
+        {"plane": "A330-200", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A330-200", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done", "note": "Fly: each version as built (CRTs, ISIS, taxi camera); Rust: the A320 deck"},
         {"plane": "A330-200", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A330-200", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "na"}
@@ -266,7 +269,7 @@
       "family": "Airbus A330 / A340",
       "features": [
         {"plane": "A330-900neo", "name": "In the game: 3D model and liveries", "web": "done", "fly": "done", "rust": "done"},
-        {"plane": "A330-900neo", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "no"},
+        {"plane": "A330-900neo", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A330-900neo", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done", "note": "Fly: each version as built (CRTs, ISIS, taxi camera); Rust: the A320 deck"},
         {"plane": "A330-900neo", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A330-900neo", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "na"}
@@ -639,7 +642,7 @@
       "family": "Boeing 777 / 787",
       "features": [
         {"plane": "787-8", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
-        {"plane": "787-8", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "no"},
+        {"plane": "787-8", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "787-8", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "787-8", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
         {"plane": "787-8", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
@@ -651,7 +654,7 @@
       "family": "Boeing 777 / 787",
       "features": [
         {"plane": "787-9", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
-        {"plane": "787-9", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "no"},
+        {"plane": "787-9", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "787-9", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "787-9", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
         {"plane": "787-9", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
@@ -663,7 +666,7 @@
       "family": "Boeing 777 / 787",
       "features": [
         {"plane": "787-10", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
-        {"plane": "787-10", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "no"},
+        {"plane": "787-10", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "787-10", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "787-10", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
         {"plane": "787-10", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
