@@ -111,7 +111,8 @@
         {"name": "Missions: gusts and strong crosswinds down to the runway, fog, 3D forests, gates to fly through", "web": "done", "fly": "no", "rust": "done", "topic": "Missions", "short": "Gusts and gates"},
         {"name": "Career: jobs for money, a research tree of aircraft, special aircraft to win, places to find", "web": "done", "fly": "no", "rust": "no", "topic": "Missions", "short": "Career"},
         {"name": "Missions: 12 more (Lukla, Paro, the Mach Loop, Concorde to New York and others)", "web": "done", "fly": "no", "rust": "no", "topic": "Missions", "short": "12 more missions"},
-        {"name": "Speed-up button in flight (up to 16 times)", "web": "done", "fly": "no", "rust": "unknown", "topic": "Flying", "short": "Speed-up"}
+        {"name": "Speed-up button in flight (up to 16 times)", "web": "done", "fly": "no", "rust": "unknown", "topic": "Flying", "short": "Speed-up"},
+        {"name": "A350 cockpit: every button works (fires, APU, smoke, circuit breakers, radios, calls; the A380 too)", "web": "done", "fly": "no", "rust": "done", "topic": "A350 cockpit", "short": "Every button works", "planes": ["A350-900", "A350-1000", "A380-800"]}
       ]
     },
     {
