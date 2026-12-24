@@ -49,3 +49,5 @@ many of its rows are `done`. So split big features into rows a player would noti
   or a picture here (`img/….webp`, a white top view; `img/….jpg` is a photo). `"code"` is its short name for the search.
 - Fly is part of the web game now (`"in": "web"` in `apps`): keep its states, the page shows only web and rust. Set `web`
   for anything done in Fly it yourself.
+- A plane with its own 3D model also has the row "Updated 3D model" (it hangs under "3D model"). A model made or converted
+  automatically is not finished: set it `done` only when the owner has approved that model, until then `doing` or `no`.

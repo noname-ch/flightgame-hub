@@ -135,6 +135,7 @@
       "features": [
         {"plane": "A220-100", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "A220-100", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "A220-100", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "A220-100", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
       ]
     },
@@ -147,6 +148,7 @@
       "features": [
         {"plane": "A220-300", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "A220-300", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "A220-300", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "A220-300", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
       ]
     },
@@ -159,6 +161,7 @@
       "features": [
         {"plane": "A318", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "A318", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "A318", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "A318", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "A318", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "A318", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "done"},
@@ -174,6 +177,7 @@
       "features": [
         {"plane": "A319", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "A319", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "A319", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "A319", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "A319", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "A319", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "done"},
@@ -189,6 +193,7 @@
       "features": [
         {"plane": "A320ceo", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A320ceo", "name": "Own 3D model", "web": "done", "fly": "done", "rust": "done"},
+        {"plane": "A320ceo", "name": "Updated 3D model", "web": "no", "fly": "no", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "A320ceo", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A320ceo", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A320ceo", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done"},
@@ -204,6 +209,7 @@
       "features": [
         {"plane": "A320neo", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "A320neo", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "A320neo", "name": "Updated 3D model", "web": "doing", "fly": "na", "rust": "doing", "note": "Newer model, waiting for approval"},
         {"plane": "A320neo", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "A320neo", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "A320neo", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "done"},
@@ -219,6 +225,7 @@
       "features": [
         {"plane": "A321ceo", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "A321ceo", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "A321ceo", "name": "Updated 3D model", "web": "doing", "fly": "na", "rust": "doing", "note": "Newer model, waiting for approval"},
         {"plane": "A321ceo", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "A321ceo", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "A321ceo", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "done"},
@@ -288,6 +295,7 @@
       "features": [
         {"plane": "A330-200", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A330-200", "name": "Own 3D model", "web": "done", "fly": "done", "rust": "done"},
+        {"plane": "A330-200", "name": "Updated 3D model", "web": "no", "fly": "no", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "A330-200", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A330-200", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done", "note": "Web: each version as built (CRTs, ISIS, taxi camera); Rust: the A320 deck"},
         {"plane": "A330-200", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done"},
@@ -303,6 +311,7 @@
       "features": [
         {"plane": "A330-300", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A330-300", "name": "Own 3D model", "web": "done", "fly": "done", "rust": "done"},
+        {"plane": "A330-300", "name": "Updated 3D model", "web": "no", "fly": "no", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "A330-300", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A330-300", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done", "note": "Web: each version as built (CRTs, ISIS, taxi camera); Rust: the A320 deck"},
         {"plane": "A330-300", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done"},
@@ -333,6 +342,7 @@
       "features": [
         {"plane": "A340-300", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A340-300", "name": "Own 3D model", "web": "done", "fly": "done", "rust": "done"},
+        {"plane": "A340-300", "name": "Updated 3D model", "web": "doing", "fly": "doing", "rust": "doing", "note": "Newer model, waiting for approval"},
         {"plane": "A340-300", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A340-300", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done", "note": "Web: each version as built (CRTs, ISIS, taxi camera); Rust: the A320 deck"},
         {"plane": "A340-300", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done"},
@@ -348,6 +358,7 @@
       "features": [
         {"plane": "A340-600", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A340-600", "name": "Own 3D model", "web": "done", "fly": "done", "rust": "done"},
+        {"plane": "A340-600", "name": "Updated 3D model", "web": "no", "fly": "no", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "A340-600", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A340-600", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done", "note": "Web: each version as built (CRTs, ISIS, taxi camera); Rust: the A320 deck"},
         {"plane": "A340-600", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done"},
@@ -363,6 +374,7 @@
       "features": [
         {"plane": "A350-900", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A350-900", "name": "Own 3D model", "web": "done", "fly": "done", "rust": "done"},
+        {"plane": "A350-900", "name": "Updated 3D model", "web": "doing", "fly": "doing", "rust": "doing", "note": "Newer model, waiting for approval"},
         {"plane": "A350-900", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A350-900", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A350-900", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done"},
@@ -378,6 +390,7 @@
       "features": [
         {"plane": "A350-900ULR", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "A350-900ULR", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "A350-900ULR", "name": "Updated 3D model", "web": "doing", "fly": "na", "rust": "doing", "note": "Newer model, waiting for approval"},
         {"plane": "A350-900ULR", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "A350-900ULR", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "A350-900ULR", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "done"},
@@ -450,6 +463,7 @@
       "features": [
         {"plane": "A380-800", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A380-800", "name": "Own 3D model", "web": "done", "fly": "done", "rust": "done"},
+        {"plane": "A380-800", "name": "Updated 3D model", "web": "doing", "fly": "doing", "rust": "doing", "note": "Newer model, waiting for approval"},
         {"plane": "A380-800", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A380-800", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A380-800", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done"},
@@ -543,6 +557,7 @@
       "features": [
         {"plane": "737 MAX 9", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "737 MAX 9", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "737 MAX 9", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "737 MAX 9", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
       ]
     },
@@ -579,6 +594,7 @@
       "features": [
         {"plane": "737-700", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "737-700", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "737-700", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "737-700", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "737-700", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "737-700", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
@@ -594,6 +610,7 @@
       "features": [
         {"plane": "737-800", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "737-800", "name": "Own 3D model", "web": "done", "fly": "done", "rust": "done"},
+        {"plane": "737-800", "name": "Updated 3D model", "web": "no", "fly": "no", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "737-800", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "737-800", "name": "Realistic 3D cockpit", "web": "no", "fly": "no", "rust": "done"},
         {"plane": "737-800", "name": "Working buttons and systems", "web": "no", "fly": "no", "rust": "unknown"},
@@ -621,6 +638,7 @@
       "features": [
         {"plane": "757-200", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "757-200", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "757-200", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "757-200", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
       ]
     },
@@ -648,6 +666,7 @@
       "features": [
         {"plane": "767-300ER", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "767-300ER", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "767-300ER", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "767-300ER", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "767-300ER", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "767-300ER", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
@@ -663,6 +682,7 @@
       "features": [
         {"plane": "747-8I", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "747-8I", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "747-8I", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "747-8I", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "747-8I", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "747-8I", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
@@ -708,6 +728,7 @@
       "features": [
         {"plane": "747-400", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "747-400", "name": "Own 3D model", "web": "done", "fly": "done", "rust": "done"},
+        {"plane": "747-400", "name": "Updated 3D model", "web": "no", "fly": "no", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "747-400", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "747-400", "name": "Realistic 3D cockpit", "web": "no", "fly": "no", "rust": "done"},
         {"plane": "747-400", "name": "Working buttons and systems", "web": "no", "fly": "no", "rust": "unknown"},
@@ -753,6 +774,7 @@
       "features": [
         {"plane": "777-200ER", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "777-200ER", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "777-200ER", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "777-200ER", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "777-200ER", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "777-200ER", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
@@ -768,6 +790,7 @@
       "features": [
         {"plane": "777-300ER", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "777-300ER", "name": "Own 3D model", "web": "done", "fly": "done", "rust": "done"},
+        {"plane": "777-300ER", "name": "Updated 3D model", "web": "no", "fly": "no", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "777-300ER", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "777-300ER", "name": "Realistic 3D cockpit", "web": "no", "fly": "no", "rust": "done"},
         {"plane": "777-300ER", "name": "Working buttons and systems", "web": "no", "fly": "no", "rust": "unknown"},
@@ -783,6 +806,7 @@
       "features": [
         {"plane": "787-8", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "787-8", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "787-8", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "787-8", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "787-8", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "787-8", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
@@ -798,6 +822,7 @@
       "features": [
         {"plane": "787-9", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "787-9", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "787-9", "name": "Updated 3D model", "web": "doing", "fly": "na", "rust": "doing", "note": "Newer model, waiting for approval"},
         {"plane": "787-9", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "787-9", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "787-9", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
@@ -813,6 +838,7 @@
       "features": [
         {"plane": "787-10", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "787-10", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "787-10", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "787-10", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "787-10", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "787-10", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
@@ -871,6 +897,7 @@
       "features": [
         {"plane": "McDonnell Douglas DC-10-10", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "McDonnell Douglas DC-10-10", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "McDonnell Douglas DC-10-10", "name": "Updated 3D model", "web": "doing", "fly": "na", "rust": "doing", "note": "Newer model, waiting for approval"},
         {"plane": "McDonnell Douglas DC-10-10", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
       ]
     },
@@ -882,6 +909,7 @@
       "features": [
         {"plane": "McDonnell Douglas DC-10-30", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "McDonnell Douglas DC-10-30", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "McDonnell Douglas DC-10-30", "name": "Updated 3D model", "web": "doing", "fly": "na", "rust": "doing", "note": "Newer model, waiting for approval"},
         {"plane": "McDonnell Douglas DC-10-30", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
       ]
     },
@@ -928,6 +956,7 @@
       "features": [
         {"plane": "Embraer E170", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Embraer E170", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "Embraer E170", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "Embraer E170", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Embraer E170", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Embraer E170", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
@@ -957,6 +986,7 @@
       "features": [
         {"plane": "Embraer E190", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Embraer E190", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "Embraer E190", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "Embraer E190", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Embraer E190", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Embraer E190", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
@@ -1069,6 +1099,7 @@
       "features": [
         {"plane": "Bombardier CRJ700", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Bombardier CRJ700", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "Bombardier CRJ700", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "Bombardier CRJ700", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Bombardier CRJ700", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Bombardier CRJ700", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
@@ -1084,6 +1115,7 @@
       "features": [
         {"plane": "Bombardier CRJ900", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Bombardier CRJ900", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "Bombardier CRJ900", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "Bombardier CRJ900", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Bombardier CRJ900", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Bombardier CRJ900", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
@@ -1128,6 +1160,7 @@
       "features": [
         {"plane": "Dash 8-400", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "Dash 8-400", "name": "Own 3D model", "web": "done", "fly": "done", "rust": "done"},
+        {"plane": "Dash 8-400", "name": "Updated 3D model", "web": "no", "fly": "no", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "Dash 8-400", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "Dash 8-400", "name": "Realistic 3D cockpit", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Dash 8-400", "name": "Working buttons and systems", "web": "no", "fly": "no", "rust": "no"},
@@ -1175,6 +1208,7 @@
       "features": [
         {"plane": "DHC-6 Twin Otter 400", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "DHC-6 Twin Otter 400", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "DHC-6 Twin Otter 400", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "DHC-6 Twin Otter 400", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
       ]
     },
@@ -1208,6 +1242,7 @@
       "features": [
         {"plane": "BAe 146-200", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "BAe 146-200", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "BAe 146-200", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "BAe 146-200", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
       ]
     },
@@ -1312,6 +1347,7 @@
       "features": [
         {"plane": "ATR 42-600", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "ATR 42-600", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "ATR 42-600", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "ATR 42-600", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "ATR 42-600", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "ATR 42-600", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
@@ -1354,6 +1390,7 @@
       "features": [
         {"plane": "Beechcraft 1900D", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Beechcraft 1900D", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "Beechcraft 1900D", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "Beechcraft 1900D", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
       ]
     },
@@ -1379,6 +1416,7 @@
       "features": [
         {"plane": "Dornier 228NG", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Dornier 228NG", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "Dornier 228NG", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "Dornier 228NG", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
       ]
     },
@@ -1482,6 +1520,7 @@
       "features": [
         {"plane": "Saab 340B", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Saab 340B", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "Saab 340B", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "Saab 340B", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
       ]
     },
@@ -1493,6 +1532,7 @@
       "features": [
         {"plane": "Saab 2000", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Saab 2000", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "Saab 2000", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "Saab 2000", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
       ]
     },
@@ -1533,6 +1573,7 @@
       "features": [
         {"plane": "Aérospatiale/BAC Concorde", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "Aérospatiale/BAC Concorde", "name": "Own 3D model", "web": "done", "fly": "done", "rust": "done"},
+        {"plane": "Aérospatiale/BAC Concorde", "name": "Updated 3D model", "web": "no", "fly": "no", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "Aérospatiale/BAC Concorde", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "Aérospatiale/BAC Concorde", "name": "Realistic 3D cockpit", "web": "no", "fly": "no", "rust": "done"},
         {"plane": "Aérospatiale/BAC Concorde", "name": "Working buttons and systems", "web": "no", "fly": "no", "rust": "unknown"},
@@ -1576,6 +1617,7 @@
       "features": [
         {"plane": "Douglas DC-3", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "Douglas DC-3", "name": "Own 3D model", "web": "done", "fly": "done", "rust": "done"},
+        {"plane": "Douglas DC-3", "name": "Updated 3D model", "web": "no", "fly": "no", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "Douglas DC-3", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "Douglas DC-3", "name": "Realistic 3D cockpit", "web": "no", "fly": "no", "rust": "done"},
         {"plane": "Douglas DC-3", "name": "Working buttons and systems", "web": "no", "fly": "no", "rust": "unknown"},
@@ -1633,6 +1675,7 @@
       "features": [
         {"plane": "Junkers Ju 52/3m", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "Junkers Ju 52/3m", "name": "Own 3D model", "web": "done", "fly": "done", "rust": "done"},
+        {"plane": "Junkers Ju 52/3m", "name": "Updated 3D model", "web": "no", "fly": "no", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "Junkers Ju 52/3m", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "Junkers Ju 52/3m", "name": "Realistic 3D cockpit", "web": "no", "fly": "no", "rust": "done"},
         {"plane": "Junkers Ju 52/3m", "name": "Working buttons and systems", "web": "no", "fly": "no", "rust": "unknown"},
@@ -1784,6 +1827,7 @@
       "features": [
         {"plane": "McDonnell Douglas F-15C Eagle", "name": "In the game: flies in 3D in its own paint", "web": "done", "fly": "done", "rust": "done", "note": "flyable only, not in the airline game"},
         {"plane": "McDonnell Douglas F-15C Eagle", "name": "Own 3D model", "web": "done", "fly": "done", "rust": "done"},
+        {"plane": "McDonnell Douglas F-15C Eagle", "name": "Updated 3D model", "web": "doing", "fly": "doing", "rust": "doing", "note": "Newer model, waiting for approval"},
         {"plane": "McDonnell Douglas F-15C Eagle", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "McDonnell Douglas F-15C Eagle", "name": "Afterburner flames", "web": "done", "fly": "done", "rust": "done"}
       ]

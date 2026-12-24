@@ -105,6 +105,14 @@ function start(B, issues) {
     if (apps.every(a => f[a.key] === "na")) return; // (needed nowhere: only in the list)
     const short = f.short || SHORT[f.name] || f.name.replace(/\s*[(:].*$/, "").split(", ")[0];
     const model = short === "3D model" && parent.pic; // (a plane's model: the plane)
+    // the updated model hangs under the plane's 3D model, which is only finished when both are
+    const up = f.name === "Updated 3D model" && nodes[`${parent.path}/3d-model`];
+    if (up) {
+      if (up.leaf) { up.leaf = false; up.name = up.label; }
+      up.rows.push(f);
+      node(`${up.path}/updated`, f.name, up, { label: "Updated", leaf: true, rows: [f], icon: iconFor(f.name) });
+      return;
+    }
     node(`${parent.path}/${slug(short)}`, f.name, parent, { label: short, leaf: true, rows: [f], ...(model ? { pic: parent.pic } : { icon: iconFor(short) || iconFor(f.name) }) });
   };
   // a plane's name on its bubble: without the maker where the rest says enough (DC-10-30, Tu-154, E190)
