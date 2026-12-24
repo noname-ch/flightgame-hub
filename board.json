@@ -104,7 +104,10 @@
         {"name": "Satellite picture under the ND map and the airport map (SAT button)", "web": "no", "fly": "no", "rust": "done"},
         {"name": "A350 cockpit: layout, windows, colours and pilots' view matched to photos of the real one", "web": "done", "fly": "done", "rust": "done"},
         {"name": "Missions: 15 flights with goals and stars (short strips, storms, mountains, emergencies)", "web": "done", "fly": "no", "rust": "done"},
-        {"name": "Missions: gusts and strong crosswinds down to the runway, fog, 3D forests, gates to fly through", "web": "done", "fly": "no", "rust": "done"}
+        {"name": "Missions: gusts and strong crosswinds down to the runway, fog, 3D forests, gates to fly through", "web": "done", "fly": "no", "rust": "done"},
+        {"name": "Career: jobs for money, a research tree of aircraft, special aircraft to win, places to find", "web": "done", "fly": "no", "rust": "no"},
+        {"name": "Missions: 12 more (Lukla, Paro, the Mach Loop, Concorde to New York and others)", "web": "done", "fly": "no", "rust": "no"},
+        {"name": "Speed-up button in flight (up to 16 times)", "web": "done", "fly": "no", "rust": "unknown"}
       ]
     },
     {
