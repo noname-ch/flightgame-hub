@@ -1,129 +1,136 @@
 {
-  "_help": "The list behind index.html. Groups have a section (Game or Aircraft); every aircraft is its own group, with a family (e.g. Airbus A330 / A340). Each row: name, optional plane, and a state per app: done (green), doing (yellow, being worked on), no (not there yet), na (not needed in that app), unknown (not checked). Optional: note, who (e.g. {\"fly\": \"Eric\"}). Requests from the page are GitHub issues labelled 'request' (see CLAUDE.md). Keep it valid JSON: python3 -m json.tool board.json >/dev/null",
+  "_help": "The list behind index.html. Groups have a section (Game or Aircraft); every aircraft is its own group, with a family (e.g. Airbus A330 / A340). Each row: name, optional plane, and a state per app: done (green), doing (yellow, being worked on), no (not there yet), na (not needed in that app), unknown (not checked). Optional: topic (the bubble between a part of the game and its features), short (the name on the feature's own bubble), note, who (e.g. {\"rust\": \"Lian\"}), planes (a game feature that shows on these aircraft's pages too). An app with \"in\" is part of that other app and has no column of its own. A group's pic is its picture in the web game (models/icons), code its short name for the search. Requests from the page are GitHub issues labelled 'request' (see CLAUDE.md). Keep it valid JSON: python3 -m json.tool board.json >/dev/null",
   "apps": [
     {"key": "web", "name": "Web game", "repo": "noname-ch/flightgame", "live": "https://noname-ch.github.io/flightgame/"},
-    {"key": "fly", "name": "Fly", "repo": "noname-ch/flightgame-fly", "live": "https://noname-ch.github.io/flightgame-fly/"},
+    {"key": "fly", "name": "Fly", "repo": "noname-ch/flightgame-fly", "live": "https://noname-ch.github.io/flightgame-fly/", "in": "web"},
     {"key": "rust", "name": "Rust app", "repo": "lianhirter-arch/flightgame-rust", "live": ""}
   ],
   "groups": [
     {
       "name": "Airline game",
       "section": "Game",
+      "pic": "img/tycoon.jpg",
       "features": [
-        {"name": "World map: 16,000 airports, cities, real runways", "web": "done", "fly": "na", "rust": "done"},
-        {"name": "Market, hangar, buying, leasing, used planes", "web": "done", "fly": "na", "rust": "done"},
-        {"name": "Timetables, slots and the slot market", "web": "done", "fly": "na", "rust": "done"},
-        {"name": "Airport shares, runways, terminals, own airports", "web": "done", "fly": "na", "rust": "done"},
-        {"name": "Story mode (from 1955)", "web": "done", "fly": "na", "rust": "done"},
-        {"name": "Rival airlines", "web": "done", "fly": "na", "rust": "done"},
-        {"name": "Random events, emergencies, crashes (5%)", "web": "done", "fly": "na", "rust": "done"},
-        {"name": "Local time at each airport, day and night", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Weather, wind, crosswind crab", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Airport editor (F3)", "web": "done", "fly": "na", "rust": "done"},
-        {"name": "Bug report (F5)", "web": "done", "fly": "na", "rust": "done"},
-        {"name": "Save files shared between web and Rust", "web": "done", "fly": "na", "rust": "done"},
-        {"name": "Multiplayer rooms", "web": "done", "fly": "na", "rust": "done"},
-        {"name": "Loans", "web": "no", "fly": "na", "rust": "no", "note": "ROADMAP"},
-        {"name": "Profit table per route", "web": "no", "fly": "na", "rust": "no", "note": "ROADMAP"},
-        {"name": "Real-world weather: real climate and seasons, fronts, hurricanes, live weather", "web": "done", "fly": "no", "rust": "done"},
-        {"name": "Weather window (F4): set the weather in one area, any time, also mid flight", "web": "done", "fly": "no", "rust": "done"},
-        {"name": "Main menu with three modes: Fly it yourself, Tycoon and Missions", "web": "done", "fly": "na", "rust": "done"},
-        {"name": "Several airlines side by side: load, copy, rename, import, export, delete with undo", "web": "no", "fly": "na", "rust": "done"}
+        {"name": "World map: 16,000 airports, cities, real runways", "web": "done", "fly": "na", "rust": "done", "topic": "World", "short": "World map"},
+        {"name": "Market, hangar, buying, leasing, used planes", "web": "done", "fly": "na", "rust": "done", "topic": "Business", "short": "Market and hangar"},
+        {"name": "Timetables, slots and the slot market", "web": "done", "fly": "na", "rust": "done", "topic": "Business", "short": "Timetables and slots"},
+        {"name": "Airport shares, runways, terminals, own airports", "web": "done", "fly": "na", "rust": "done", "topic": "Business", "short": "Own airports"},
+        {"name": "Story mode (from 1955)", "web": "done", "fly": "na", "rust": "done", "topic": "Playing", "short": "Story mode"},
+        {"name": "Rival airlines", "web": "done", "fly": "na", "rust": "done", "topic": "Business", "short": "Rival airlines"},
+        {"name": "Random events, emergencies, crashes (5%)", "web": "done", "fly": "na", "rust": "done", "topic": "Playing", "short": "Random events"},
+        {"name": "Local time at each airport, day and night", "web": "done", "fly": "done", "rust": "done", "topic": "World", "short": "Local time"},
+        {"name": "Weather, wind, crosswind crab", "web": "done", "fly": "done", "rust": "done", "topic": "World", "short": "Wind and weather"},
+        {"name": "Airport editor (F3)", "web": "done", "fly": "na", "rust": "done", "topic": "World", "short": "Airport editor"},
+        {"name": "Bug report (F5)", "web": "done", "fly": "na", "rust": "done", "topic": "Playing", "short": "Bug report"},
+        {"name": "Save files shared between web and Rust", "web": "done", "fly": "na", "rust": "done", "topic": "Playing", "short": "Shared saves"},
+        {"name": "Multiplayer rooms", "web": "done", "fly": "na", "rust": "done", "topic": "Playing", "short": "Multiplayer"},
+        {"name": "Loans", "web": "no", "fly": "na", "rust": "no", "note": "On the roadmap", "topic": "Business", "short": "Loans"},
+        {"name": "Profit table per route", "web": "no", "fly": "na", "rust": "no", "note": "On the roadmap", "topic": "Business", "short": "Profit per route"},
+        {"name": "Real-world weather: real climate and seasons, fronts, hurricanes, live weather", "web": "done", "fly": "no", "rust": "done", "topic": "World", "short": "Real climate"},
+        {"name": "Weather window (F4): set the weather in one area, any time, also mid flight", "web": "done", "fly": "no", "rust": "done", "topic": "World", "short": "Weather window"},
+        {"name": "Main menu with three modes: Fly it yourself, Tycoon and Missions", "web": "done", "fly": "na", "rust": "done", "topic": "Playing", "short": "Main menu"},
+        {"name": "Several airlines side by side: load, copy, rename, import, export, delete with undo", "web": "no", "fly": "na", "rust": "done", "topic": "Business", "short": "Several airlines"}
       ]
     },
     {
       "name": "3D and looks",
       "section": "Game",
+      "pic": "img/looks.jpg",
       "features": [
-        {"name": "3D view of every flight (124+ types)", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Real terrain", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Liveries (F7): per plane, designer, community", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Real airport layouts from OpenStreetMap", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Water: seas, lakes, rivers", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Volumetric clouds, weather systems, lightning", "web": "no", "fly": "no", "rust": "done"},
-        {"name": "Approach, runway and PAPI lights from far", "web": "done", "fly": "done", "rust": "done", "who": {"rust": "Claude"}},
-        {"name": "Moving parts: flaps, control surfaces, reversers, wing bending", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Spinning props, blurred prop discs", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Prepare scenery: pick an area to load ahead, sharp and ready when you fly there", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Aircraft position lights, beacons, strobes, landing lights (wing tip lights bend with the wing)", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Buildings in every town and city", "web": "done", "fly": "unknown", "rust": "done"},
-        {"name": "Forests with trees", "web": "no", "fly": "no", "rust": "done"},
-        {"name": "Local weather: single solid storms, patches of cloud, rain and fog", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Cheap cloud style (Puffs)", "web": "no", "fly": "no", "rust": "done"},
-        {"name": "Rain and snow drops on the windscreen", "web": "no", "fly": "no", "rust": "done"},
-        {"name": "Clouds drift with the local wind", "web": "no", "fly": "no", "rust": "done"},
-        {"name": "Steady clouds (no wobble or grain)", "web": "na", "fly": "na", "rust": "done"},
-        {"name": "Dark solid window glass, cabin windows on every model", "web": "done", "fly": "done", "rust": "no"},
-        {"name": "Photo mode (F9): own light, weather, lens, pictures up to 6K", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Houses by what they are: old towns, modern homes, flats, offices, skyscrapers, halls", "web": "no", "fly": "no", "rust": "done"},
-        {"name": "Photo mode: realistic trees and grass", "web": "no", "fly": "no", "rust": "done"},
-        {"name": "Photo mode: landscape sharp out to the horizon, with its own detail setting", "web": "no", "fly": "no", "rust": "done"},
-        {"name": "Realistic lighting: sky reflections on the planes, true-colour ground, no clipped snow", "web": "no", "fly": "no", "rust": "done"},
-        {"name": "Liveries painted after real photos, glossy and metal paint with reflections", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Real sunset and dusk: the sky fades slowly, hills lit only where they see the sun", "web": "no", "fly": "no", "rust": "done"},
-        {"name": "Photo mode: grass distance, density and height, leaning with the wind", "web": "no", "fly": "no", "rust": "done"},
-        {"name": "Wet runways with reflections, water thrown up by tyres and engines", "web": "no", "fly": "no", "rust": "done"},
-        {"name": "Detailed runway and apron surfaces (asphalt, concrete, rubber marks)", "web": "no", "fly": "no", "rust": "done"},
-        {"name": "Light streaks on wet runways, halos in the rain", "web": "no", "fly": "no", "rust": "done"},
-        {"name": "Rain and fog on the wings (drips, wingtip spray, fog over the wing)", "web": "no", "fly": "no", "rust": "done"},
-        {"name": "Title screen and mission pictures taken in the game", "web": "done", "fly": "na", "rust": "done"},
-        {"name": "Films from the game behind the main menu", "web": "done", "fly": "na", "rust": "done"},
-        {"name": "One look: same menu, colours and fonts in the web game and the Rust app", "web": "done", "fly": "na", "rust": "done"},
-        {"name": "Landing gear with real doors, folding legs and hydraulics (A318, A319, A320, A320neo, A350)", "web": "done", "fly": "done", "rust": "done"}
+        {"name": "3D view of every flight (124+ types)", "web": "done", "fly": "done", "rust": "done", "topic": "Aircraft", "short": "3D view"},
+        {"name": "Real terrain", "web": "done", "fly": "done", "rust": "done", "topic": "Landscape", "short": "Real terrain"},
+        {"name": "Liveries (F7): per plane, designer, community", "web": "done", "fly": "done", "rust": "done", "topic": "Aircraft", "short": "Liveries"},
+        {"name": "Real airport layouts from OpenStreetMap", "web": "done", "fly": "done", "rust": "done", "topic": "Landscape", "short": "Real airports"},
+        {"name": "Water: seas, lakes, rivers", "web": "done", "fly": "done", "rust": "done", "topic": "Landscape", "short": "Water"},
+        {"name": "Volumetric clouds, weather systems, lightning", "web": "no", "fly": "no", "rust": "done", "topic": "Weather", "short": "Volumetric clouds"},
+        {"name": "Approach, runway and PAPI lights from far", "web": "done", "fly": "done", "rust": "done", "who": {"rust": "Claude"}, "topic": "Light", "short": "Runway lights"},
+        {"name": "Moving parts: flaps, control surfaces, reversers, wing bending", "web": "done", "fly": "done", "rust": "done", "topic": "Aircraft", "short": "Moving parts"},
+        {"name": "Spinning props, blurred prop discs", "web": "done", "fly": "done", "rust": "done", "topic": "Aircraft", "short": "Propellers"},
+        {"name": "Prepare scenery: pick an area to load ahead, sharp and ready when you fly there", "web": "done", "fly": "done", "rust": "done", "topic": "Landscape", "short": "Prepare scenery"},
+        {"name": "Aircraft position lights, beacons, strobes, landing lights (wing tip lights bend with the wing)", "web": "done", "fly": "done", "rust": "done", "topic": "Light", "short": "Aircraft lights"},
+        {"name": "Buildings in every town and city", "web": "done", "fly": "unknown", "rust": "done", "topic": "Landscape", "short": "Towns"},
+        {"name": "Forests with trees", "web": "no", "fly": "no", "rust": "done", "topic": "Landscape", "short": "Forests"},
+        {"name": "Local weather: single solid storms, patches of cloud, rain and fog", "web": "done", "fly": "done", "rust": "done", "topic": "Weather", "short": "Local storms"},
+        {"name": "Cheap cloud style (Puffs)", "web": "no", "fly": "no", "rust": "done", "topic": "Weather", "short": "Puffs"},
+        {"name": "Rain and snow drops on the windscreen", "web": "no", "fly": "no", "rust": "done", "topic": "Weather", "short": "Drops on the windscreen"},
+        {"name": "Clouds drift with the local wind", "web": "no", "fly": "no", "rust": "done", "topic": "Weather", "short": "Drifting clouds"},
+        {"name": "Steady clouds (no wobble or grain)", "web": "na", "fly": "na", "rust": "done", "topic": "Weather", "short": "Steady clouds"},
+        {"name": "Dark solid window glass, cabin windows on every model", "web": "done", "fly": "done", "rust": "no", "topic": "Aircraft", "short": "Window glass"},
+        {"name": "Photo mode (F9): own light, weather, lens, pictures up to 6K", "web": "done", "fly": "done", "rust": "done", "topic": "Photo mode", "short": "Photo mode"},
+        {"name": "Houses by what they are: old towns, modern homes, flats, offices, skyscrapers, halls", "web": "no", "fly": "no", "rust": "done", "topic": "Landscape", "short": "Kinds of houses"},
+        {"name": "Photo mode: realistic trees and grass", "web": "no", "fly": "no", "rust": "done", "topic": "Photo mode", "short": "Trees and grass"},
+        {"name": "Photo mode: landscape sharp out to the horizon, with its own detail setting", "web": "no", "fly": "no", "rust": "done", "topic": "Photo mode", "short": "Sharp horizon"},
+        {"name": "Realistic lighting: sky reflections on the planes, true-colour ground, no clipped snow", "web": "no", "fly": "no", "rust": "done", "topic": "Light", "short": "Realistic light"},
+        {"name": "Liveries painted after real photos, glossy and metal paint with reflections", "web": "done", "fly": "done", "rust": "done", "topic": "Aircraft", "short": "Real paint"},
+        {"name": "Real sunset and dusk: the sky fades slowly, hills lit only where they see the sun", "web": "no", "fly": "no", "rust": "done", "topic": "Light", "short": "Sunset and dusk"},
+        {"name": "Photo mode: grass distance, density and height, leaning with the wind", "web": "no", "fly": "no", "rust": "done", "topic": "Photo mode", "short": "Grass settings"},
+        {"name": "Wet runways with reflections, water thrown up by tyres and engines", "web": "no", "fly": "no", "rust": "done", "topic": "Light", "short": "Wet runways"},
+        {"name": "Detailed runway and apron surfaces (asphalt, concrete, rubber marks)", "web": "no", "fly": "no", "rust": "done", "topic": "Landscape", "short": "Runway surfaces"},
+        {"name": "Light streaks on wet runways, halos in the rain", "web": "no", "fly": "no", "rust": "done", "topic": "Light", "short": "Light streaks"},
+        {"name": "Rain and fog on the wings (drips, wingtip spray, fog over the wing)", "web": "no", "fly": "no", "rust": "done", "topic": "Weather", "short": "Rain on the wings"},
+        {"name": "Title screen and mission pictures taken in the game", "web": "done", "fly": "na", "rust": "done", "topic": "Menu", "short": "Menu pictures"},
+        {"name": "Films from the game behind the main menu", "web": "done", "fly": "na", "rust": "done", "topic": "Menu", "short": "Menu films"},
+        {"name": "One look: same menu, colours and fonts in the web game and the Rust app", "web": "done", "fly": "na", "rust": "done", "topic": "Menu", "short": "One look"},
+        {"name": "Landing gear with real doors, folding legs and hydraulics (A318, A319, A320, A320neo, A350)", "web": "done", "fly": "done", "rust": "done", "planes": ["A318", "A319", "A320ceo", "A320neo", "A350-900", "A350-900ULR", "A350-1000", "A350-1000ULR"], "topic": "Aircraft", "short": "Gear doors"}
       ]
     },
     {
       "name": "Sound",
       "section": "Game",
+      "pic": "img/sound.svg",
       "features": [
-        {"name": "Engine sounds (synth + recorded) and the F6 mixer", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Cockpit sounds: real GPWS words, callouts, tones, cabin", "web": "done", "fly": "done", "rust": "no", "note": "Rust: callouts as text only. Per plane under Aircraft"}
+        {"name": "Engine sounds (synth + recorded) and the F6 mixer", "web": "done", "fly": "done", "rust": "done", "short": "Engines"},
+        {"name": "Cockpit sounds: real GPWS words, callouts, tones, cabin", "web": "done", "fly": "done", "rust": "no", "note": "Rust: callouts as text only. Per plane under Planes", "short": "Cockpit sounds"}
       ]
     },
     {
       "name": "Fly it yourself",
       "section": "Game",
+      "pic": "img/fly.jpg",
       "features": [
-        {"name": "Hand flying: 16 types, stalls, trim, limiter (L)", "web": "done", "fly": "done", "rust": "done", "note": "Web opens the Fly page (✈ Fly / P). Per plane under Aircraft"},
-        {"name": "Start screen: gallery, airport, livery, time, wind", "web": "done", "fly": "done", "rust": "no"},
-        {"name": "Autopilot, MCDU, real ND map", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Cockpit views on Ctrl + arrows (captain, middle, first officer, overhead)", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "No bank limit: a steep turn costs g", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Radios: ATIS, tower calls, transponder, TCAS", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Panels as modules you can move or copy to other planes", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Fly on a phone: touch controls (thrust lever, stick or tilt, buttons)", "web": "done", "fly": "done", "rust": "na"},
-        {"name": "Autopilot numbers on the 3D FCU (speed, heading, altitude, V/S) in the A320, A330 and A340", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Stalls by the physics: the lift breaks away and it falls, nose and wing drop by themselves", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "ND mode/range knobs and VOR/ADF arrow switches on the 3D EFIS panel (A320, A330, A340)", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "ND airport map at ZOOM in real OANS colours, TERR ON ND switch, each pilot's own EFIS (A320, A330, A340 and the others)", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "A350 cockpit: its own front panels with screwed plates and 3D knobs; a map with its own settings on the side screens", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "A350 cockpit: cabin with 3D seats, pedals, sidesticks and side windows that open", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "A350 cockpit: pedestal with keyboards, radio panels and screens that work", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "A350 cockpit: tablet with flight info, checklists and events (failures, crashes)", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Windshield charm sways in flight and shakes on touchdown", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Satellite picture under the ND map and the airport map (SAT button)", "web": "no", "fly": "no", "rust": "done"},
-        {"name": "A350 cockpit: layout, windows, colours and pilots' view matched to photos of the real one", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Missions: 15 flights with goals and stars (short strips, storms, mountains, emergencies)", "web": "done", "fly": "no", "rust": "done"},
-        {"name": "Missions: gusts and strong crosswinds down to the runway, fog, 3D forests, gates to fly through", "web": "done", "fly": "no", "rust": "done"},
-        {"name": "Career: jobs for money, a research tree of aircraft, special aircraft to win, places to find", "web": "done", "fly": "no", "rust": "no"},
-        {"name": "Missions: 12 more (Lukla, Paro, the Mach Loop, Concorde to New York and others)", "web": "done", "fly": "no", "rust": "no"},
-        {"name": "Speed-up button in flight (up to 16 times)", "web": "done", "fly": "no", "rust": "unknown"}
+        {"name": "Hand flying: 16 types, stalls, trim, limiter (L)", "web": "done", "fly": "done", "rust": "done", "note": "Per plane under Planes", "topic": "Flying", "short": "Hand flying"},
+        {"name": "Start screen: gallery, airport, livery, time, wind", "web": "done", "fly": "done", "rust": "no", "topic": "Flying", "short": "Start screen"},
+        {"name": "Autopilot, MCDU, real ND map", "web": "done", "fly": "done", "rust": "done", "topic": "Cockpit", "short": "Autopilot and MCDU"},
+        {"name": "Cockpit views on Ctrl + arrows (captain, middle, first officer, overhead)", "web": "done", "fly": "done", "rust": "done", "topic": "Cockpit", "short": "Views"},
+        {"name": "No bank limit: a steep turn costs g", "web": "done", "fly": "done", "rust": "done", "topic": "Flying", "short": "Steep turns"},
+        {"name": "Radios: ATIS, tower calls, transponder, TCAS", "web": "done", "fly": "done", "rust": "done", "topic": "Cockpit", "short": "Radios"},
+        {"name": "Panels as modules you can move or copy to other planes", "web": "done", "fly": "done", "rust": "done", "topic": "Cockpit", "short": "Movable panels"},
+        {"name": "Fly on a phone: touch controls (thrust lever, stick or tilt, buttons)", "web": "done", "fly": "done", "rust": "na", "topic": "Flying", "short": "Fly on a phone"},
+        {"name": "Autopilot numbers on the 3D FCU (speed, heading, altitude, V/S) in the A320, A330 and A340", "web": "done", "fly": "done", "rust": "done", "planes": ["A320ceo", "A330-200", "A330-300", "A330-900neo", "A340-300", "A340-600"], "topic": "Cockpit", "short": "FCU numbers"},
+        {"name": "Stalls by the physics: the lift breaks away and it falls, nose and wing drop by themselves", "web": "done", "fly": "done", "rust": "done", "topic": "Flying", "short": "Real stalls"},
+        {"name": "ND mode/range knobs and VOR/ADF arrow switches on the 3D EFIS panel (A320, A330, A340)", "web": "done", "fly": "done", "rust": "done", "planes": ["A320ceo", "A330-200", "A330-300", "A330-900neo", "A340-300", "A340-600"], "topic": "Cockpit", "short": "EFIS knobs"},
+        {"name": "ND airport map at ZOOM in real OANS colours, TERR ON ND switch, each pilot's own EFIS (A320, A330, A340 and the others)", "web": "done", "fly": "done", "rust": "done", "planes": ["A320ceo", "A330-200", "A330-300", "A330-900neo", "A340-300", "A340-600"], "topic": "Cockpit", "short": "Airport map"},
+        {"name": "A350 cockpit: its own front panels with screwed plates and 3D knobs; a map with its own settings on the side screens", "web": "done", "fly": "done", "rust": "done", "planes": ["A350-900", "A350-1000"], "topic": "A350 cockpit", "short": "Front panels"},
+        {"name": "A350 cockpit: cabin with 3D seats, pedals, sidesticks and side windows that open", "web": "done", "fly": "done", "rust": "done", "planes": ["A350-900", "A350-1000"], "topic": "A350 cockpit", "short": "Seats and windows"},
+        {"name": "A350 cockpit: pedestal with keyboards, radio panels and screens that work", "web": "done", "fly": "done", "rust": "done", "planes": ["A350-900", "A350-1000"], "topic": "A350 cockpit", "short": "Pedestal"},
+        {"name": "A350 cockpit: tablet with flight info, checklists and events (failures, crashes)", "web": "done", "fly": "done", "rust": "done", "planes": ["A350-900", "A350-1000"], "topic": "A350 cockpit", "short": "Tablet"},
+        {"name": "Windshield charm sways in flight and shakes on touchdown", "web": "done", "fly": "done", "rust": "done", "topic": "Cockpit", "short": "Windshield charm"},
+        {"name": "Satellite picture under the ND map and the airport map (SAT button)", "web": "no", "fly": "no", "rust": "done", "topic": "Cockpit", "short": "Satellite map"},
+        {"name": "A350 cockpit: layout, windows, colours and pilots' view matched to photos of the real one", "web": "done", "fly": "done", "rust": "done", "planes": ["A350-900", "A350-1000"], "topic": "A350 cockpit", "short": "Real layout"},
+        {"name": "Missions: 15 flights with goals and stars (short strips, storms, mountains, emergencies)", "web": "done", "fly": "no", "rust": "done", "topic": "Missions", "short": "15 missions"},
+        {"name": "Missions: gusts and strong crosswinds down to the runway, fog, 3D forests, gates to fly through", "web": "done", "fly": "no", "rust": "done", "topic": "Missions", "short": "Gusts and gates"},
+        {"name": "Career: jobs for money, a research tree of aircraft, special aircraft to win, places to find", "web": "done", "fly": "no", "rust": "no", "topic": "Missions", "short": "Career"},
+        {"name": "Missions: 12 more (Lukla, Paro, the Mach Loop, Concorde to New York and others)", "web": "done", "fly": "no", "rust": "no", "topic": "Missions", "short": "12 more missions"},
+        {"name": "Speed-up button in flight (up to 16 times)", "web": "done", "fly": "no", "rust": "unknown", "topic": "Flying", "short": "Speed-up"}
       ]
     },
     {
       "name": "Crashes",
       "section": "Game",
+      "pic": "img/crashes.jpg",
       "features": [
-        {"name": "Breakable parts: wingtips, wings, elevators, tumbling", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Wing strikes, fuselage break-up, fireballs, debris", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Fire trails, burning pieces, Concorde reheat", "web": "done", "fly": "done", "rust": "done"},
-        {"name": "Fuselage breaks in up to five sections (behind the cockpit, ahead of the tail)", "web": "done", "fly": "done", "rust": "no"}
+        {"name": "Breakable parts: wingtips, wings, elevators, tumbling", "web": "done", "fly": "done", "rust": "done", "short": "Breaking wings"},
+        {"name": "Wing strikes, fuselage break-up, fireballs, debris", "web": "done", "fly": "done", "rust": "done", "short": "Wing strikes"},
+        {"name": "Fire trails, burning pieces, Concorde reheat", "web": "done", "fly": "done", "rust": "done", "short": "Fire"},
+        {"name": "Fuselage breaks in up to five sections (behind the cockpit, ahead of the tail)", "web": "done", "fly": "done", "rust": "no", "short": "Fuselage breaks"}
       ]
     },
     {
       "name": "A220-100",
       "section": "Aircraft",
       "family": "Airbus A220",
+      "pic": "a220-100",
+      "code": "BCS1",
       "features": [
         {"plane": "A220-100", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "A220-100", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -133,6 +140,8 @@
       "name": "A220-300",
       "section": "Aircraft",
       "family": "Airbus A220",
+      "pic": "a220-300",
+      "code": "BCS3",
       "features": [
         {"plane": "A220-300", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "A220-300", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -142,6 +151,8 @@
       "name": "A318",
       "section": "Aircraft",
       "family": "Airbus A320 family",
+      "pic": "a318",
+      "code": "A318",
       "features": [
         {"plane": "A318", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "A318", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -154,6 +165,8 @@
       "name": "A319",
       "section": "Aircraft",
       "family": "Airbus A320 family",
+      "pic": "a319",
+      "code": "A319",
       "features": [
         {"plane": "A319", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "A319", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -166,6 +179,8 @@
       "name": "A320ceo",
       "section": "Aircraft",
       "family": "Airbus A320 family",
+      "pic": "a320",
+      "code": "A320",
       "features": [
         {"plane": "A320ceo", "name": "In the game: 3D model and liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A320ceo", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
@@ -178,6 +193,8 @@
       "name": "A320neo",
       "section": "Aircraft",
       "family": "Airbus A320 family",
+      "pic": "a320neo",
+      "code": "A20N",
       "features": [
         {"plane": "A320neo", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "A320neo", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -190,6 +207,8 @@
       "name": "A321ceo",
       "section": "Aircraft",
       "family": "Airbus A320 family",
+      "pic": "a321",
+      "code": "A321",
       "features": [
         {"plane": "A321ceo", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "A321ceo", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -202,6 +221,8 @@
       "name": "A321neo",
       "section": "Aircraft",
       "family": "Airbus A320 family",
+      "pic": "a321neo",
+      "code": "A21N",
       "features": [
         {"plane": "A321neo", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "A321neo", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -214,6 +235,7 @@
       "name": "A321XLR",
       "section": "Aircraft",
       "family": "Airbus A320 family",
+      "pic": "a321xlr",
       "features": [
         {"plane": "A321XLR", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "A321XLR", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -226,6 +248,7 @@
       "name": "A300",
       "section": "Aircraft",
       "family": "Airbus A300 / A310",
+      "pic": "a300",
       "features": [
         {"plane": "A300", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "A300", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -235,6 +258,7 @@
       "name": "A310-200",
       "section": "Aircraft",
       "family": "Airbus A300 / A310",
+      "pic": "a310",
       "features": [
         {"plane": "A310-200", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "A310-200", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -247,10 +271,12 @@
       "name": "A330-200",
       "section": "Aircraft",
       "family": "Airbus A330 / A340",
+      "pic": "a330-200",
+      "code": "A332",
       "features": [
         {"plane": "A330-200", "name": "In the game: 3D model and liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A330-200", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
-        {"plane": "A330-200", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done", "note": "Fly: each version as built (CRTs, ISIS, taxi camera); Rust: the A320 deck"},
+        {"plane": "A330-200", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done", "note": "Web: each version as built (CRTs, ISIS, taxi camera); Rust: the A320 deck"},
         {"plane": "A330-200", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A330-200", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "na"}
       ]
@@ -259,10 +285,12 @@
       "name": "A330-300",
       "section": "Aircraft",
       "family": "Airbus A330 / A340",
+      "pic": "a330-300",
+      "code": "A333",
       "features": [
         {"plane": "A330-300", "name": "In the game: 3D model and liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A330-300", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
-        {"plane": "A330-300", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done", "note": "Fly: each version as built (CRTs, ISIS, taxi camera); Rust: the A320 deck"},
+        {"plane": "A330-300", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done", "note": "Web: each version as built (CRTs, ISIS, taxi camera); Rust: the A320 deck"},
         {"plane": "A330-300", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A330-300", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"}
       ]
@@ -271,10 +299,12 @@
       "name": "A330-900neo",
       "section": "Aircraft",
       "family": "Airbus A330 / A340",
+      "pic": "a330-900",
+      "code": "A339",
       "features": [
         {"plane": "A330-900neo", "name": "In the game: 3D model and liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A330-900neo", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
-        {"plane": "A330-900neo", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done", "note": "Fly: each version as built (CRTs, ISIS, taxi camera); Rust: the A320 deck"},
+        {"plane": "A330-900neo", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done", "note": "Web: each version as built (CRTs, ISIS, taxi camera); Rust: the A320 deck"},
         {"plane": "A330-900neo", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A330-900neo", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "na"}
       ]
@@ -283,10 +313,12 @@
       "name": "A340-300",
       "section": "Aircraft",
       "family": "Airbus A330 / A340",
+      "pic": "a340-300",
+      "code": "A343",
       "features": [
         {"plane": "A340-300", "name": "In the game: 3D model and liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A340-300", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
-        {"plane": "A340-300", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done", "note": "Fly: each version as built (CRTs, ISIS, taxi camera); Rust: the A320 deck"},
+        {"plane": "A340-300", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done", "note": "Web: each version as built (CRTs, ISIS, taxi camera); Rust: the A320 deck"},
         {"plane": "A340-300", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A340-300", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"}
       ]
@@ -295,10 +327,12 @@
       "name": "A340-600",
       "section": "Aircraft",
       "family": "Airbus A330 / A340",
+      "pic": "a340-600",
+      "code": "A346",
       "features": [
         {"plane": "A340-600", "name": "In the game: 3D model and liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A340-600", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
-        {"plane": "A340-600", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done", "note": "Fly: each version as built (CRTs, ISIS, taxi camera); Rust: the A320 deck"},
+        {"plane": "A340-600", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done", "note": "Web: each version as built (CRTs, ISIS, taxi camera); Rust: the A320 deck"},
         {"plane": "A340-600", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A340-600", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"}
       ]
@@ -307,6 +341,8 @@
       "name": "A350-900",
       "section": "Aircraft",
       "family": "Airbus A350",
+      "pic": "a350-900",
+      "code": "A359",
       "features": [
         {"plane": "A350-900", "name": "In the game: 3D model and liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A350-900", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
@@ -320,6 +356,7 @@
       "name": "A350-900ULR",
       "section": "Aircraft",
       "family": "Airbus A350",
+      "pic": "a350-900ulr",
       "features": [
         {"plane": "A350-900ULR", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "A350-900ULR", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -332,6 +369,8 @@
       "name": "A350-1000",
       "section": "Aircraft",
       "family": "Airbus A350",
+      "pic": "a350-1000",
+      "code": "A35K",
       "features": [
         {"plane": "A350-1000", "name": "In the game: 3D model and liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A350-1000", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
@@ -344,6 +383,7 @@
       "name": "A350-1000ULR",
       "section": "Aircraft",
       "family": "Airbus A350",
+      "pic": "a350-1000ulr",
       "features": [
         {"plane": "A350-1000ULR", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "A350-1000ULR", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -356,6 +396,7 @@
       "name": "A350-2000",
       "section": "Aircraft",
       "family": "Airbus A350",
+      "pic": "a350-2000",
       "features": [
         {"plane": "A350-2000", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "A350-2000", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -368,6 +409,7 @@
       "name": "A350-20000",
       "section": "Aircraft",
       "family": "Airbus A350",
+      "pic": "a350-20000",
       "features": [
         {"plane": "A350-20000", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "A350-20000", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -380,6 +422,8 @@
       "name": "A380-800",
       "section": "Aircraft",
       "family": "Airbus A380",
+      "pic": "a380-800",
+      "code": "A388",
       "features": [
         {"plane": "A380-800", "name": "In the game: 3D model and liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A380-800", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
@@ -392,6 +436,7 @@
       "name": "707-120",
       "section": "Aircraft",
       "family": "Boeing 707 / 720 / 727",
+      "pic": "b707-120",
       "features": [
         {"plane": "707-120", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "707-120", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -401,6 +446,7 @@
       "name": "707-320B",
       "section": "Aircraft",
       "family": "Boeing 707 / 720 / 727",
+      "pic": "b707-320b",
       "features": [
         {"plane": "707-320B", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "707-320B", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -410,6 +456,7 @@
       "name": "720",
       "section": "Aircraft",
       "family": "Boeing 707 / 720 / 727",
+      "pic": "b720",
       "features": [
         {"plane": "720", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "720", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -422,6 +469,8 @@
       "name": "727-100",
       "section": "Aircraft",
       "family": "Boeing 707 / 720 / 727",
+      "pic": "b727-100",
+      "code": "B721",
       "features": [
         {"plane": "727-100", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "727-100", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -434,6 +483,8 @@
       "name": "727-200",
       "section": "Aircraft",
       "family": "Boeing 707 / 720 / 727",
+      "pic": "b727-200",
+      "code": "B722",
       "features": [
         {"plane": "727-200", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "727-200", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -446,6 +497,8 @@
       "name": "737 MAX 8",
       "section": "Aircraft",
       "family": "Boeing 737",
+      "pic": "b737-8",
+      "code": "B38M",
       "features": [
         {"plane": "737 MAX 8", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "737 MAX 8", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -455,6 +508,8 @@
       "name": "737 MAX 9",
       "section": "Aircraft",
       "family": "Boeing 737",
+      "pic": "b737-9",
+      "code": "B39M",
       "features": [
         {"plane": "737 MAX 9", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "737 MAX 9", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -464,6 +519,8 @@
       "name": "737-200",
       "section": "Aircraft",
       "family": "Boeing 737",
+      "pic": "b737-200",
+      "code": "B732",
       "features": [
         {"plane": "737-200", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "737-200", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -473,6 +530,8 @@
       "name": "737-300",
       "section": "Aircraft",
       "family": "Boeing 737",
+      "pic": "b737-300",
+      "code": "B733",
       "features": [
         {"plane": "737-300", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "737-300", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -482,6 +541,8 @@
       "name": "737-700",
       "section": "Aircraft",
       "family": "Boeing 737",
+      "pic": "b737-700",
+      "code": "B737",
       "features": [
         {"plane": "737-700", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "737-700", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -494,6 +555,8 @@
       "name": "737-800",
       "section": "Aircraft",
       "family": "Boeing 737",
+      "pic": "b737-800",
+      "code": "B738",
       "features": [
         {"plane": "737-800", "name": "In the game: 3D model and liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "737-800", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
@@ -506,6 +569,8 @@
       "name": "717-200",
       "section": "Aircraft",
       "family": "Boeing 717 / 757 / 767",
+      "pic": "b717",
+      "code": "B712",
       "features": [
         {"plane": "717-200", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "717-200", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -515,6 +580,8 @@
       "name": "757-200",
       "section": "Aircraft",
       "family": "Boeing 717 / 757 / 767",
+      "pic": "b757-200",
+      "code": "B752",
       "features": [
         {"plane": "757-200", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "757-200", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -524,6 +591,8 @@
       "name": "767-200",
       "section": "Aircraft",
       "family": "Boeing 717 / 757 / 767",
+      "pic": "b767-200",
+      "code": "B762",
       "features": [
         {"plane": "767-200", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "767-200", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -536,6 +605,8 @@
       "name": "767-300ER",
       "section": "Aircraft",
       "family": "Boeing 717 / 757 / 767",
+      "pic": "b767-300er",
+      "code": "B763",
       "features": [
         {"plane": "767-300ER", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "767-300ER", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -548,6 +619,8 @@
       "name": "747-8I",
       "section": "Aircraft",
       "family": "Boeing 747",
+      "pic": "b747-8",
+      "code": "B748",
       "features": [
         {"plane": "747-8I", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "747-8I", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -560,6 +633,8 @@
       "name": "747-100",
       "section": "Aircraft",
       "family": "Boeing 747",
+      "pic": "b747-100",
+      "code": "B741",
       "features": [
         {"plane": "747-100", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "747-100", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -572,6 +647,8 @@
       "name": "747-200B",
       "section": "Aircraft",
       "family": "Boeing 747",
+      "pic": "b747-200b",
+      "code": "B742",
       "features": [
         {"plane": "747-200B", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "747-200B", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -584,6 +661,8 @@
       "name": "747-400",
       "section": "Aircraft",
       "family": "Boeing 747",
+      "pic": "b747-400",
+      "code": "B744",
       "features": [
         {"plane": "747-400", "name": "In the game: 3D model and liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "747-400", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
@@ -596,6 +675,8 @@
       "name": "747SP",
       "section": "Aircraft",
       "family": "Boeing 747",
+      "pic": "b747sp",
+      "code": "B74S",
       "features": [
         {"plane": "747SP", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "747SP", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -608,6 +689,8 @@
       "name": "777-9",
       "section": "Aircraft",
       "family": "Boeing 777 / 787",
+      "pic": "b777-9",
+      "code": "B779",
       "features": [
         {"plane": "777-9", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "777-9", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -620,6 +703,8 @@
       "name": "777-200ER",
       "section": "Aircraft",
       "family": "Boeing 777 / 787",
+      "pic": "b777-200er",
+      "code": "B772",
       "features": [
         {"plane": "777-200ER", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "777-200ER", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -632,6 +717,8 @@
       "name": "777-300ER",
       "section": "Aircraft",
       "family": "Boeing 777 / 787",
+      "pic": "b777-300er",
+      "code": "B77W",
       "features": [
         {"plane": "777-300ER", "name": "In the game: 3D model and liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "777-300ER", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
@@ -644,6 +731,8 @@
       "name": "787-8",
       "section": "Aircraft",
       "family": "Boeing 777 / 787",
+      "pic": "b787-8",
+      "code": "B788",
       "features": [
         {"plane": "787-8", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "787-8", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
@@ -656,6 +745,8 @@
       "name": "787-9",
       "section": "Aircraft",
       "family": "Boeing 777 / 787",
+      "pic": "b787-9",
+      "code": "B789",
       "features": [
         {"plane": "787-9", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "787-9", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
@@ -668,6 +759,8 @@
       "name": "787-10",
       "section": "Aircraft",
       "family": "Boeing 777 / 787",
+      "pic": "b787-10",
+      "code": "B78X",
       "features": [
         {"plane": "787-10", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "787-10", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
@@ -680,6 +773,7 @@
       "name": "Douglas DC-8-50",
       "section": "Aircraft",
       "family": "Douglas / McDonnell Douglas jets",
+      "pic": "dc-8-50",
       "features": [
         {"plane": "Douglas DC-8-50", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Douglas DC-8-50", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -689,6 +783,7 @@
       "name": "Douglas DC-8-63",
       "section": "Aircraft",
       "family": "Douglas / McDonnell Douglas jets",
+      "pic": "dc-8-63",
       "features": [
         {"plane": "Douglas DC-8-63", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Douglas DC-8-63", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -698,6 +793,7 @@
       "name": "Douglas DC-9-30",
       "section": "Aircraft",
       "family": "Douglas / McDonnell Douglas jets",
+      "pic": "dc-9-30",
       "features": [
         {"plane": "Douglas DC-9-30", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Douglas DC-9-30", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -707,6 +803,7 @@
       "name": "Douglas DC-9-50",
       "section": "Aircraft",
       "family": "Douglas / McDonnell Douglas jets",
+      "pic": "dc-9-50",
       "features": [
         {"plane": "Douglas DC-9-50", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Douglas DC-9-50", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -716,6 +813,7 @@
       "name": "McDonnell Douglas DC-10-10",
       "section": "Aircraft",
       "family": "Douglas / McDonnell Douglas jets",
+      "pic": "dc-10-10",
       "features": [
         {"plane": "McDonnell Douglas DC-10-10", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "McDonnell Douglas DC-10-10", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -725,6 +823,7 @@
       "name": "McDonnell Douglas DC-10-30",
       "section": "Aircraft",
       "family": "Douglas / McDonnell Douglas jets",
+      "pic": "dc-10-30",
       "features": [
         {"plane": "McDonnell Douglas DC-10-30", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "McDonnell Douglas DC-10-30", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -734,6 +833,8 @@
       "name": "McDonnell Douglas MD-11",
       "section": "Aircraft",
       "family": "Douglas / McDonnell Douglas jets",
+      "pic": "md-11",
+      "code": "MD11",
       "features": [
         {"plane": "McDonnell Douglas MD-11", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "McDonnell Douglas MD-11", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -743,6 +844,7 @@
       "name": "McDonnell Douglas MD-81",
       "section": "Aircraft",
       "family": "Douglas / McDonnell Douglas jets",
+      "pic": "md-81",
       "features": [
         {"plane": "McDonnell Douglas MD-81", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "McDonnell Douglas MD-81", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -752,6 +854,7 @@
       "name": "McDonnell Douglas MD-82",
       "section": "Aircraft",
       "family": "Douglas / McDonnell Douglas jets",
+      "pic": "md-82",
       "features": [
         {"plane": "McDonnell Douglas MD-82", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "McDonnell Douglas MD-82", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -761,6 +864,8 @@
       "name": "Embraer E170",
       "section": "Aircraft",
       "family": "Embraer",
+      "pic": "e170",
+      "code": "E170",
       "features": [
         {"plane": "Embraer E170", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Embraer E170", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -773,6 +878,7 @@
       "name": "Embraer E175",
       "section": "Aircraft",
       "family": "Embraer",
+      "pic": "e175",
       "features": [
         {"plane": "Embraer E175", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Embraer E175", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -785,6 +891,8 @@
       "name": "Embraer E190",
       "section": "Aircraft",
       "family": "Embraer",
+      "pic": "e190",
+      "code": "E190",
       "features": [
         {"plane": "Embraer E190", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Embraer E190", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -797,6 +905,8 @@
       "name": "Embraer E190-E2",
       "section": "Aircraft",
       "family": "Embraer",
+      "pic": "e190-e2",
+      "code": "E290",
       "features": [
         {"plane": "Embraer E190-E2", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Embraer E190-E2", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -809,6 +919,8 @@
       "name": "Embraer E195",
       "section": "Aircraft",
       "family": "Embraer",
+      "pic": "e195",
+      "code": "E195",
       "features": [
         {"plane": "Embraer E195", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Embraer E195", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -821,6 +933,8 @@
       "name": "Embraer E195-E2",
       "section": "Aircraft",
       "family": "Embraer",
+      "pic": "e195-e2",
+      "code": "E295",
       "features": [
         {"plane": "Embraer E195-E2", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Embraer E195-E2", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -833,6 +947,7 @@
       "name": "Embraer EMB 110 Bandeirante",
       "section": "Aircraft",
       "family": "Embraer",
+      "pic": "emb110",
       "features": [
         {"plane": "Embraer EMB 110 Bandeirante", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Embraer EMB 110 Bandeirante", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -842,6 +957,7 @@
       "name": "Embraer EMB 120 Brasília",
       "section": "Aircraft",
       "family": "Embraer",
+      "pic": "emb120",
       "features": [
         {"plane": "Embraer EMB 120 Brasília", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Embraer EMB 120 Brasília", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -851,6 +967,8 @@
       "name": "Embraer ERJ 145",
       "section": "Aircraft",
       "family": "Embraer",
+      "pic": "erj145",
+      "code": "E145",
       "features": [
         {"plane": "Embraer ERJ 145", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Embraer ERJ 145", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -863,6 +981,8 @@
       "name": "Bombardier CRJ200",
       "section": "Aircraft",
       "family": "Bombardier and de Havilland Canada",
+      "pic": "crj200",
+      "code": "CRJ2",
       "features": [
         {"plane": "Bombardier CRJ200", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Bombardier CRJ200", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -875,6 +995,8 @@
       "name": "Bombardier CRJ700",
       "section": "Aircraft",
       "family": "Bombardier and de Havilland Canada",
+      "pic": "crj700",
+      "code": "CRJ7",
       "features": [
         {"plane": "Bombardier CRJ700", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Bombardier CRJ700", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -887,6 +1009,8 @@
       "name": "Bombardier CRJ900",
       "section": "Aircraft",
       "family": "Bombardier and de Havilland Canada",
+      "pic": "crj900",
+      "code": "CRJ9",
       "features": [
         {"plane": "Bombardier CRJ900", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Bombardier CRJ900", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -899,6 +1023,8 @@
       "name": "Bombardier Global 7500",
       "section": "Aircraft",
       "family": "Bombardier and de Havilland Canada",
+      "pic": "global7500",
+      "code": "GL7T",
       "features": [
         {"plane": "Bombardier Global 7500", "name": "In the game: 3D model and liveries", "web": "no", "fly": "done", "rust": "no", "note": "flyable only, not in the airline game"},
         {"plane": "Bombardier Global 7500", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
@@ -911,6 +1037,7 @@
       "name": "Canadair CRJ100",
       "section": "Aircraft",
       "family": "Bombardier and de Havilland Canada",
+      "pic": "crj100",
       "features": [
         {"plane": "Canadair CRJ100", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Canadair CRJ100", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -923,6 +1050,8 @@
       "name": "Dash 8-400",
       "section": "Aircraft",
       "family": "Bombardier and de Havilland Canada",
+      "pic": "q400",
+      "code": "DH8D",
       "features": [
         {"plane": "Dash 8-400", "name": "In the game: 3D model and liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "Dash 8-400", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
@@ -935,6 +1064,7 @@
       "name": "DHC Dash 7",
       "section": "Aircraft",
       "family": "Bombardier and de Havilland Canada",
+      "pic": "dhc7",
       "features": [
         {"plane": "DHC Dash 7", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "DHC Dash 7", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -944,6 +1074,7 @@
       "name": "DHC Dash 8-100",
       "section": "Aircraft",
       "family": "Bombardier and de Havilland Canada",
+      "pic": "dash8-100",
       "features": [
         {"plane": "DHC Dash 8-100", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "DHC Dash 8-100", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -953,6 +1084,7 @@
       "name": "DHC-6 Twin Otter",
       "section": "Aircraft",
       "family": "Bombardier and de Havilland Canada",
+      "pic": "dhc6",
       "features": [
         {"plane": "DHC-6 Twin Otter", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "DHC-6 Twin Otter", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -962,6 +1094,7 @@
       "name": "DHC-6 Twin Otter 400",
       "section": "Aircraft",
       "family": "Bombardier and de Havilland Canada",
+      "pic": "dhc6-400",
       "features": [
         {"plane": "DHC-6 Twin Otter 400", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "DHC-6 Twin Otter 400", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -971,6 +1104,7 @@
       "name": "Avro RJ100",
       "section": "Aircraft",
       "family": "Other regional jets",
+      "pic": "rj100",
       "features": [
         {"plane": "Avro RJ100", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Avro RJ100", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -980,6 +1114,7 @@
       "name": "BAC One-Eleven 200",
       "section": "Aircraft",
       "family": "Other regional jets",
+      "pic": "bac111",
       "features": [
         {"plane": "BAC One-Eleven 200", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "BAC One-Eleven 200", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -989,6 +1124,7 @@
       "name": "BAe 146-200",
       "section": "Aircraft",
       "family": "Other regional jets",
+      "pic": "bae146",
       "features": [
         {"plane": "BAe 146-200", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "BAe 146-200", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -998,6 +1134,8 @@
       "name": "Fokker 70",
       "section": "Aircraft",
       "family": "Other regional jets",
+      "pic": "f70",
+      "code": "F70",
       "features": [
         {"plane": "Fokker 70", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Fokker 70", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -1007,6 +1145,8 @@
       "name": "Fokker 100",
       "section": "Aircraft",
       "family": "Other regional jets",
+      "pic": "f100",
+      "code": "F100",
       "features": [
         {"plane": "Fokker 100", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Fokker 100", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -1016,6 +1156,7 @@
       "name": "Fokker F28 Fellowship",
       "section": "Aircraft",
       "family": "Other regional jets",
+      "pic": "f28",
       "features": [
         {"plane": "Fokker F28 Fellowship", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Fokker F28 Fellowship", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -1025,6 +1166,7 @@
       "name": "Sukhoi Superjet 100",
       "section": "Aircraft",
       "family": "Other regional jets",
+      "pic": "ssj100",
       "features": [
         {"plane": "Sukhoi Superjet 100", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Sukhoi Superjet 100", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -1034,6 +1176,7 @@
       "name": "Tupolev Tu-134",
       "section": "Aircraft",
       "family": "Other regional jets",
+      "pic": "tu-134",
       "features": [
         {"plane": "Tupolev Tu-134", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Tupolev Tu-134", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -1043,6 +1186,7 @@
       "name": "VFW-Fokker 614",
       "section": "Aircraft",
       "family": "Other regional jets",
+      "pic": "vfw614",
       "features": [
         {"plane": "VFW-Fokker 614", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "VFW-Fokker 614", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -1052,6 +1196,7 @@
       "name": "Yakovlev Yak-40",
       "section": "Aircraft",
       "family": "Other regional jets",
+      "pic": "yak-40",
       "features": [
         {"plane": "Yakovlev Yak-40", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Yakovlev Yak-40", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -1061,6 +1206,7 @@
       "name": "ATR 42-300",
       "section": "Aircraft",
       "family": "Turboprops",
+      "pic": "atr42-300",
       "features": [
         {"plane": "ATR 42-300", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "ATR 42-300", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -1073,6 +1219,7 @@
       "name": "ATR 42-600",
       "section": "Aircraft",
       "family": "Turboprops",
+      "pic": "atr42-600",
       "features": [
         {"plane": "ATR 42-600", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "ATR 42-600", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -1085,6 +1232,7 @@
       "name": "ATR 72-500",
       "section": "Aircraft",
       "family": "Turboprops",
+      "pic": "atr72-500",
       "features": [
         {"plane": "ATR 72-500", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "ATR 72-500", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -1097,6 +1245,7 @@
       "name": "ATR 72-600",
       "section": "Aircraft",
       "family": "Turboprops",
+      "pic": "atr72-600",
       "features": [
         {"plane": "ATR 72-600", "name": "In the game: 3D model and liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "ATR 72-600", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
@@ -1109,6 +1258,7 @@
       "name": "Beechcraft 1900D",
       "section": "Aircraft",
       "family": "Turboprops",
+      "pic": "b1900d",
       "features": [
         {"plane": "Beechcraft 1900D", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Beechcraft 1900D", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -1118,6 +1268,7 @@
       "name": "Bristol Britannia 310",
       "section": "Aircraft",
       "family": "Turboprops",
+      "pic": "brit-310",
       "features": [
         {"plane": "Bristol Britannia 310", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Bristol Britannia 310", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -1130,6 +1281,7 @@
       "name": "Dornier 228NG",
       "section": "Aircraft",
       "family": "Turboprops",
+      "pic": "do228ng",
       "features": [
         {"plane": "Dornier 228NG", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Dornier 228NG", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -1139,6 +1291,7 @@
       "name": "Dornier 328",
       "section": "Aircraft",
       "family": "Turboprops",
+      "pic": "do328",
       "features": [
         {"plane": "Dornier 328", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Dornier 328", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -1148,6 +1301,7 @@
       "name": "Fokker 50",
       "section": "Aircraft",
       "family": "Turboprops",
+      "pic": "f50",
       "features": [
         {"plane": "Fokker 50", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Fokker 50", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -1157,6 +1311,7 @@
       "name": "Fokker F27 Friendship",
       "section": "Aircraft",
       "family": "Turboprops",
+      "pic": "f27",
       "features": [
         {"plane": "Fokker F27 Friendship", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Fokker F27 Friendship", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -1169,6 +1324,7 @@
       "name": "Hawker Siddeley HS 748",
       "section": "Aircraft",
       "family": "Turboprops",
+      "pic": "hs748",
       "features": [
         {"plane": "Hawker Siddeley HS 748", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Hawker Siddeley HS 748", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -1181,6 +1337,7 @@
       "name": "Ilyushin Il-18",
       "section": "Aircraft",
       "family": "Turboprops",
+      "pic": "il-18",
       "features": [
         {"plane": "Ilyushin Il-18", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Ilyushin Il-18", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -1193,6 +1350,7 @@
       "name": "Lockheed L-188 Electra",
       "section": "Aircraft",
       "family": "Turboprops",
+      "pic": "l-188",
       "features": [
         {"plane": "Lockheed L-188 Electra", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Lockheed L-188 Electra", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -1205,6 +1363,7 @@
       "name": "NAMC YS-11",
       "section": "Aircraft",
       "family": "Turboprops",
+      "pic": "ys-11",
       "features": [
         {"plane": "NAMC YS-11", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "NAMC YS-11", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -1217,6 +1376,7 @@
       "name": "Saab 340B",
       "section": "Aircraft",
       "family": "Turboprops",
+      "pic": "saab340",
       "features": [
         {"plane": "Saab 340B", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Saab 340B", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -1226,6 +1386,7 @@
       "name": "Saab 2000",
       "section": "Aircraft",
       "family": "Turboprops",
+      "pic": "saab2000",
       "features": [
         {"plane": "Saab 2000", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Saab 2000", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -1235,6 +1396,7 @@
       "name": "Tupolev Tu-114",
       "section": "Aircraft",
       "family": "Turboprops",
+      "pic": "tu-114",
       "features": [
         {"plane": "Tupolev Tu-114", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Tupolev Tu-114", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -1247,6 +1409,7 @@
       "name": "Vickers Viscount 700",
       "section": "Aircraft",
       "family": "Turboprops",
+      "pic": "vc-700",
       "features": [
         {"plane": "Vickers Viscount 700", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Vickers Viscount 700", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -1259,6 +1422,8 @@
       "name": "Aérospatiale/BAC Concorde",
       "section": "Aircraft",
       "family": "Supersonic",
+      "pic": "concorde",
+      "code": "CONC",
       "features": [
         {"plane": "Aérospatiale/BAC Concorde", "name": "In the game: 3D model and liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "Aérospatiale/BAC Concorde", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
@@ -1271,6 +1436,7 @@
       "name": "Tupolev Tu-144",
       "section": "Aircraft",
       "family": "Supersonic",
+      "pic": "tu-144",
       "features": [
         {"plane": "Tupolev Tu-144", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Tupolev Tu-144", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -1283,6 +1449,7 @@
       "name": "Convair CV-340",
       "section": "Aircraft",
       "family": "Classics and propliners",
+      "pic": "cv-340",
       "features": [
         {"plane": "Convair CV-340", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Convair CV-340", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -1295,6 +1462,8 @@
       "name": "Douglas DC-3",
       "section": "Aircraft",
       "family": "Classics and propliners",
+      "pic": "dc-3",
+      "code": "DC3",
       "features": [
         {"plane": "Douglas DC-3", "name": "In the game: 3D model and liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "Douglas DC-3", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
@@ -1307,6 +1476,7 @@
       "name": "Douglas DC-4",
       "section": "Aircraft",
       "family": "Classics and propliners",
+      "pic": "dc-4",
       "features": [
         {"plane": "Douglas DC-4", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Douglas DC-4", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -1319,6 +1489,7 @@
       "name": "Douglas DC-6B",
       "section": "Aircraft",
       "family": "Classics and propliners",
+      "pic": "dc-6b",
       "features": [
         {"plane": "Douglas DC-6B", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Douglas DC-6B", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -1331,6 +1502,7 @@
       "name": "Douglas DC-7C Seven Seas",
       "section": "Aircraft",
       "family": "Classics and propliners",
+      "pic": "dc-7c",
       "features": [
         {"plane": "Douglas DC-7C Seven Seas", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Douglas DC-7C Seven Seas", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -1343,6 +1515,8 @@
       "name": "Junkers Ju 52/3m",
       "section": "Aircraft",
       "family": "Classics and propliners",
+      "pic": "ju52",
+      "code": "JU52",
       "features": [
         {"plane": "Junkers Ju 52/3m", "name": "In the game: 3D model and liveries", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "Junkers Ju 52/3m", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
@@ -1355,6 +1529,7 @@
       "name": "Lockheed L-1049G Super Constellation",
       "section": "Aircraft",
       "family": "Classics and propliners",
+      "pic": "l-1049g",
       "features": [
         {"plane": "Lockheed L-1049G Super Constellation", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Lockheed L-1049G Super Constellation", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
@@ -1367,6 +1542,8 @@
       "name": "COMAC C919",
       "section": "Aircraft",
       "family": "Other jets",
+      "pic": "c919",
+      "code": "C919",
       "features": [
         {"plane": "COMAC C919", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "COMAC C919", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -1376,6 +1553,7 @@
       "name": "Convair 880",
       "section": "Aircraft",
       "family": "Other jets",
+      "pic": "cv-880",
       "features": [
         {"plane": "Convair 880", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Convair 880", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -1385,6 +1563,7 @@
       "name": "de Havilland Comet 4",
       "section": "Aircraft",
       "family": "Other jets",
+      "pic": "comet4",
       "features": [
         {"plane": "de Havilland Comet 4", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "de Havilland Comet 4", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -1394,6 +1573,7 @@
       "name": "Hawker Siddeley Trident 1C",
       "section": "Aircraft",
       "family": "Other jets",
+      "pic": "trident",
       "features": [
         {"plane": "Hawker Siddeley Trident 1C", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Hawker Siddeley Trident 1C", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -1403,6 +1583,7 @@
       "name": "Ilyushin Il-62",
       "section": "Aircraft",
       "family": "Other jets",
+      "pic": "il-62",
       "features": [
         {"plane": "Ilyushin Il-62", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Ilyushin Il-62", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -1412,6 +1593,7 @@
       "name": "Ilyushin Il-86",
       "section": "Aircraft",
       "family": "Other jets",
+      "pic": "il-86",
       "features": [
         {"plane": "Ilyushin Il-86", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Ilyushin Il-86", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -1421,6 +1603,7 @@
       "name": "Lockheed L-1011 TriStar",
       "section": "Aircraft",
       "family": "Other jets",
+      "pic": "l-1011",
       "features": [
         {"plane": "Lockheed L-1011 TriStar", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Lockheed L-1011 TriStar", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -1430,6 +1613,7 @@
       "name": "Sud Aviation Caravelle III",
       "section": "Aircraft",
       "family": "Other jets",
+      "pic": "caravelle",
       "features": [
         {"plane": "Sud Aviation Caravelle III", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Sud Aviation Caravelle III", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -1439,6 +1623,7 @@
       "name": "Tupolev Tu-104A",
       "section": "Aircraft",
       "family": "Other jets",
+      "pic": "tu-104",
       "features": [
         {"plane": "Tupolev Tu-104A", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Tupolev Tu-104A", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -1448,6 +1633,7 @@
       "name": "Tupolev Tu-154",
       "section": "Aircraft",
       "family": "Other jets",
+      "pic": "tu-154",
       "features": [
         {"plane": "Tupolev Tu-154", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Tupolev Tu-154", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -1457,6 +1643,7 @@
       "name": "Vickers VC10",
       "section": "Aircraft",
       "family": "Other jets",
+      "pic": "vc10",
       "features": [
         {"plane": "Vickers VC10", "name": "In the game: 3D model and liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Vickers VC10", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
@@ -1466,6 +1653,8 @@
       "name": "McDonnell Douglas F-15C Eagle",
       "section": "Aircraft",
       "family": "Military",
+      "pic": "img/f-15c.webp",
+      "code": "F15",
       "features": [
         {"plane": "McDonnell Douglas F-15C Eagle", "name": "In the game: 3D model in its own paint", "web": "done", "fly": "done", "rust": "done", "note": "flyable only, not in the airline game"},
         {"plane": "McDonnell Douglas F-15C Eagle", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},

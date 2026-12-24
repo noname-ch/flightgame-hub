@@ -6,7 +6,9 @@
   tools/board.py set "A340-300 · Working buttons and systems" rust doing [--who Lian]
   tools/board.py set "Multiplayer rooms" fly na
   tools/board.py add "Airline game" "Loans" --web no --fly na --rust no [--note "…"]
-  tools/board.py add "A321XLR" "Realistic 3D cockpit" --plane A321XLR --section Aircraft --family "Airbus A320 family" --fly no
+  tools/board.py add "A321XLR" "Realistic 3D cockpit" --plane A321XLR --section Aircraft --family "Airbus A320 family" --pic a321xlr --web no
+  tools/board.py add "3D and looks" "Folding wing tips" --topic Aircraft --short "Folding tips" --planes "777-9"
+  tools/board.py link "Folding wing tips" 777-9 777-300ER    show a game feature on these planes' pages too
 
 `set` and `add` rewrite board.json in its one-feature-per-line layout; commit and push yourself.
 A feature is named as the page shows it: "<plane> · <name>" for aircraft rows, "<name>" otherwise.
@@ -17,6 +19,7 @@ from pathlib import Path
 BOARD = Path(__file__).resolve().parent.parent / "board.json"
 REPO = "noname-ch/flightgame-hub"
 STATES = ["done", "doing", "no", "na", "unknown"]
+GROUP_KEYS = ["name", "section", "family", "pic", "code"]  # in this order in the file; pic and code: see CLAUDE.md
 
 
 def load():
@@ -29,9 +32,9 @@ def save(b):
     out += ["    " + d(a) + ("," if i < len(b["apps"]) - 1 else "") for i, a in enumerate(b["apps"])]
     out += ["  ],", '  "groups": [']
     for gi, g in enumerate(b["groups"]):
-        out += ["    {", f'      "name": {d(g["name"])},', f'      "section": {d(g.get("section", "Game"))},']
-        if g.get("family"):
-            out += [f'      "family": {d(g["family"])},']
+        g.setdefault("section", "Game")
+        out += ["    {"] + [f'      {d(k)}: {d(g[k])},' for k in GROUP_KEYS if g.get(k)]
+        out += [f'      {d(k)}: {d(v)},' for k, v in g.items() if k not in GROUP_KEYS and k != "features"]
         out += ['      "features": [']
         out += ["        " + d(f) + ("," if i < len(g["features"]) - 1 else "") for i, f in enumerate(g["features"])]
         out += ["      ]", "    }" + ("," if gi < len(b["groups"]) - 1 else "")]
@@ -97,17 +100,44 @@ def cmd_set(a):
     print(f"{full(f)}: {a.app} = {a.state}")
 
 
+def planes_of(b, names):
+    known = {g["name"].lower(): g["name"] for g in b["groups"] if g.get("section") == "Aircraft"}
+    bad = [n for n in names if n.lower() not in known]
+    if bad:
+        sys.exit(f"no aircraft named {bad}; names are as on the page")
+    return [known[n.lower()] for n in names]
+
+
+def cmd_link(a):
+    b = load()
+    hits = [f for g, f in rows(b) if g.get("section") != "Aircraft" and f["name"].lower() == a.feature.lower()]
+    if len(hits) != 1:
+        sys.exit(f"{len(hits)} game features named {a.feature!r}; use `find` to get the exact name")
+    f = hits[0]
+    names = planes_of(b, a.planes)
+    now = [n for n in f.get("planes", []) if n not in names] if a.remove else list(dict.fromkeys(f.get("planes", []) + names))
+    f.pop("planes", None)
+    if now:
+        f["planes"] = now
+    save(b)
+    print(f"{f['name']}: on the pages of {', '.join(now) or 'no plane'}")
+
+
 def cmd_add(a):
     b = load()
+    planes = planes_of(b, [n.strip() for n in a.planes.split(",") if n.strip()]) if a.planes else []
     g = next((g for g in b["groups"] if g["name"].lower() == a.group.lower()), None)
     if not g:
-        g = {"name": a.group, "section": a.section, **({"family": a.family} if a.family else {}), "features": []}
+        g = {"name": a.group, "section": a.section, **{k: getattr(a, k) for k in ("family", "pic", "code") if getattr(a, k)}, "features": []}
         b["groups"].append(g)
     f = ({"plane": a.plane} if a.plane else {}) | {"name": a.name}
     for x in b["apps"]:
         f[x["key"]] = getattr(a, x["key"]) or "no"
-    if a.note:
-        f["note"] = a.note
+    for k in ("topic", "short", "note"):
+        if getattr(a, k):
+            f[k] = getattr(a, k)
+    if planes:
+        f["planes"] = planes
     g["features"].append(f)
     save(b)
     print(f"Added {full(f)} to {g['name']}")
@@ -123,9 +153,16 @@ def main():
     d = s.add_parser("add"); d.add_argument("group"); d.add_argument("name"); d.add_argument("--plane")
     d.add_argument("--section", default="Game", choices=["Game", "Aircraft"]); d.add_argument("--note")
     d.add_argument("--family", help="for a new aircraft group: its family, e.g. 'Airbus A330 / A340'")
+    d.add_argument("--topic", help="for a game feature: the bubble it hangs on, e.g. Weather under 3D and looks")
+    d.add_argument("--short", help="the name on its bubble, two or three words")
+    d.add_argument("--pic", help="for a new aircraft group: its picture's name in the web game's models/icons, e.g. a350-900")
+    d.add_argument("--code", help="for a new aircraft group: its short name, e.g. A359")
+    d.add_argument("--planes", help="for a game feature: the aircraft that have it, with commas; it shows on their pages too")
     for k in ("web", "fly", "rust"):
         d.add_argument("--" + k, choices=STATES)
     d.set_defaults(fn=cmd_add)
+    l = s.add_parser("link"); l.add_argument("feature"); l.add_argument("planes", nargs="+")
+    l.add_argument("--remove", action="store_true"); l.set_defaults(fn=cmd_link)
     a = p.parse_args()
     a.fn(a)
 
