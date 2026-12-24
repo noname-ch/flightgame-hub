@@ -21,7 +21,7 @@ const fullName = f => (f.plane ? f.plane + " · " : "") + f.name;
 
 // The names on the bubbles of the features every plane has (the game's own have a `short` in board.json)
 const SHORT = {
-  "In the game: 3D model and liveries": "3D model", "In the game: 3D model in its own paint": "3D model", "Fly it yourself": "Fly it",
+  "Own 3D model": "3D model", "In the game: flies in 3D with liveries": "Liveries", "In the game: flies in 3D in its own paint": "Own paint", "Fly it yourself": "Fly it",
   "Realistic 3D cockpit": "3D cockpit", "Working buttons and systems": "Buttons", "Cockpit sounds: GPWS, callouts, warnings": "Cockpit sounds",
   "Own detailed 3D model with turning fans": "Turning fans", "Afterburner flames": "Afterburner",
 };
