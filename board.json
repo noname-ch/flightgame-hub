@@ -109,9 +109,9 @@
         {"name": "A350 cockpit: layout, windows, colours and pilots' view matched to photos of the real one", "web": "done", "fly": "done", "rust": "done", "planes": ["A350-900", "A350-1000"], "topic": "A350 cockpit", "short": "Real layout"},
         {"name": "Missions: 15 flights with goals and stars (short strips, storms, mountains, emergencies)", "web": "done", "fly": "no", "rust": "done", "topic": "Missions", "short": "15 missions"},
         {"name": "Missions: gusts and strong crosswinds down to the runway, fog, 3D forests, gates to fly through", "web": "done", "fly": "no", "rust": "done", "topic": "Missions", "short": "Gusts and gates"},
-        {"name": "Career: jobs for money, a research tree of aircraft, special aircraft to win, places to find", "web": "done", "fly": "no", "rust": "no", "topic": "Missions", "short": "Career"},
-        {"name": "Missions: 12 more (Lukla, Paro, the Mach Loop, Concorde to New York and others)", "web": "done", "fly": "no", "rust": "no", "topic": "Missions", "short": "12 more missions"},
-        {"name": "Speed-up button in flight (up to 16 times)", "web": "done", "fly": "no", "rust": "no", "topic": "Flying", "short": "Speed-up"},
+        {"name": "Career: jobs for money, a research tree of aircraft, special aircraft to win, places to find", "web": "done", "fly": "no", "rust": "done", "topic": "Missions", "short": "Career"},
+        {"name": "Missions: 12 more (Lukla, Paro, the Mach Loop, Concorde to New York and others)", "web": "done", "fly": "no", "rust": "done", "topic": "Missions", "short": "12 more missions"},
+        {"name": "Speed-up button in flight (up to 16 times)", "web": "done", "fly": "no", "rust": "done", "topic": "Flying", "short": "Speed-up"},
         {"name": "A350 cockpit: every button works (fires, APU, smoke, circuit breakers, radios, calls; the A380 too)", "web": "done", "fly": "no", "rust": "done", "topic": "A350 cockpit", "short": "Every button works", "planes": ["A350-900", "A350-1000", "A380-800"]},
         {"name": "Replays: watch your flights again like a film, six cameras, a timeline of what happened", "web": "done", "fly": "no", "rust": "done", "topic": "Flying", "short": "Replays"}
       ]
