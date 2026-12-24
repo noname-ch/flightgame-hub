@@ -113,6 +113,15 @@ function start(B, issues) {
       node(`${up.path}/updated`, f.name, up, { label: "Updated", leaf: true, rows: [f], icon: iconFor(f.name) });
       return;
     }
+    // a row with `under` hangs on another bubble of its plane (3D cockpit, Landing gear)
+    if (f.under) {
+      const path = `${parent.path}/${f.under}`, title = (f.under[0].toUpperCase() + f.under.slice(1)).replace(/-/g, " ");
+      const over = nodes[path] || node(path, title, parent, { icon: iconFor(title) });
+      if (over.leaf) { over.leaf = false; over.name = over.label; }
+      over.rows.push(f);
+      node(`${path}/${slug(short.split(" ")[0])}`, f.name, over, { label: short, leaf: true, rows: [f], icon: iconFor(f.name) });
+      return;
+    }
     node(`${parent.path}/${slug(short)}`, f.name, parent, { label: short, leaf: true, rows: [f], ...(model ? { pic: parent.pic } : { icon: iconFor(short) || iconFor(f.name) }) });
   };
   // a plane's name on its bubble: without the maker where the rest says enough (DC-10-30, Tu-154, E190)

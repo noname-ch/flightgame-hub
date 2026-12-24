@@ -71,7 +71,7 @@
         {"name": "Title screen and mission pictures taken in the game", "web": "done", "fly": "na", "rust": "done", "topic": "Menu", "short": "Menu pictures"},
         {"name": "Films from the game behind the main menu", "web": "done", "fly": "na", "rust": "done", "topic": "Menu", "short": "Menu films"},
         {"name": "One look: same menu, colours and fonts in the web game and the Rust app", "web": "done", "fly": "na", "rust": "done", "topic": "Menu", "short": "One look"},
-        {"name": "Landing gear with real doors, folding legs and hydraulics (A318, A319, A320, A320neo, A350)", "web": "done", "fly": "done", "rust": "done", "planes": ["A318", "A319", "A320ceo", "A320neo", "A350-900", "A350-900ULR", "A350-1000", "A350-1000ULR"], "topic": "Aircraft", "short": "Gear doors"}
+        {"name": "Landing gear with real doors, folding legs and hydraulics (A318, A319, A320, A320neo, A350)", "web": "done", "fly": "done", "rust": "done", "topic": "Aircraft", "short": "Gear doors"}
       ]
     },
     {
@@ -137,7 +137,9 @@
         {"plane": "A220-100", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "A220-100", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "A220-100", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
-        {"plane": "A220-100", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "A220-100", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "A220-100", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "A220-100", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -150,7 +152,9 @@
         {"plane": "A220-300", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "A220-300", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "A220-300", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
-        {"plane": "A220-300", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "A220-300", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "A220-300", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "A220-300", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -166,7 +170,9 @@
         {"plane": "A318", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "A318", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "A318", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "done"},
-        {"plane": "A318", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "A318", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "A318", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "A318", "name": "Landing gear: real doors", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -182,7 +188,9 @@
         {"plane": "A319", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "A319", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "A319", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "done"},
-        {"plane": "A319", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "A319", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "A319", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "A319", "name": "Landing gear: real doors", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -197,8 +205,10 @@
         {"plane": "A320ceo", "name": "Updated 3D model", "web": "no", "fly": "no", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "A320ceo", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A320ceo", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done"},
-        {"plane": "A320ceo", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done"},
-        {"plane": "A320ceo", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "done", "who": {"rust": "Claude"}}
+        {"plane": "A320ceo", "name": "Working buttons and systems", "web": "doing", "fly": "doing", "rust": "done", "under": "3d-cockpit", "short": "Buttons 492/583", "note": "Web game: 492 of 583 controls react when pressed on the runway"},
+        {"plane": "A320ceo", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "done", "who": {"rust": "Claude"}},
+        {"plane": "A320ceo", "name": "Landing gear: correct wheels", "web": "done", "fly": "done", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "A320ceo", "name": "Landing gear: real doors", "web": "done", "fly": "done", "rust": "done", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -214,7 +224,9 @@
         {"plane": "A320neo", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "A320neo", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "A320neo", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "done"},
-        {"plane": "A320neo", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "A320neo", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "A320neo", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "A320neo", "name": "Landing gear: real doors", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -230,7 +242,9 @@
         {"plane": "A321ceo", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "A321ceo", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "A321ceo", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "done"},
-        {"plane": "A321ceo", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "A321ceo", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "A321ceo", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "A321ceo", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -245,7 +259,9 @@
         {"plane": "A321neo", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "A321neo", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "A321neo", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "done"},
-        {"plane": "A321neo", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "A321neo", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "A321neo", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "A321neo", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -259,7 +275,9 @@
         {"plane": "A321XLR", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "A321XLR", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "A321XLR", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "done"},
-        {"plane": "A321XLR", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "A321XLR", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "A321XLR", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "A321XLR", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -270,7 +288,9 @@
       "features": [
         {"plane": "A300", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "A300", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "A300", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "A300", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "A300", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "A300", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -284,7 +304,9 @@
         {"plane": "A310-200", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "A310-200", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "A310-200", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "done"},
-        {"plane": "A310-200", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "A310-200", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "A310-200", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "A310-200", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -299,8 +321,10 @@
         {"plane": "A330-200", "name": "Updated 3D model", "web": "no", "fly": "no", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "A330-200", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A330-200", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done", "note": "Web: each version as built (CRTs, ISIS, taxi camera); Rust: the A320 deck"},
-        {"plane": "A330-200", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done"},
-        {"plane": "A330-200", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "na"}
+        {"plane": "A330-200", "name": "Working buttons and systems", "web": "doing", "fly": "doing", "rust": "done", "under": "3d-cockpit", "short": "Buttons 492/583", "note": "Web game: 492 of 583 controls react when pressed on the runway"},
+        {"plane": "A330-200", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "na"},
+        {"plane": "A330-200", "name": "Landing gear: correct wheels", "web": "done", "fly": "done", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "A330-200", "name": "Landing gear: real doors", "web": "no", "fly": "no", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -315,8 +339,10 @@
         {"plane": "A330-300", "name": "Updated 3D model", "web": "no", "fly": "no", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "A330-300", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A330-300", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done", "note": "Web: each version as built (CRTs, ISIS, taxi camera); Rust: the A320 deck"},
-        {"plane": "A330-300", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done"},
-        {"plane": "A330-300", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"}
+        {"plane": "A330-300", "name": "Working buttons and systems", "web": "doing", "fly": "doing", "rust": "done", "under": "3d-cockpit", "short": "Buttons 492/583", "note": "Web game: 492 of 583 controls react when pressed on the runway"},
+        {"plane": "A330-300", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"},
+        {"plane": "A330-300", "name": "Landing gear: correct wheels", "web": "done", "fly": "done", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "A330-300", "name": "Landing gear: real doors", "web": "no", "fly": "no", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -330,8 +356,10 @@
         {"plane": "A330-900neo", "name": "Own 3D model", "web": "no", "fly": "no", "rust": "no", "note": "Borrows a similar plane's model"},
         {"plane": "A330-900neo", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A330-900neo", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done", "note": "Web: each version as built (CRTs, ISIS, taxi camera); Rust: the A320 deck"},
-        {"plane": "A330-900neo", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done"},
-        {"plane": "A330-900neo", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "na"}
+        {"plane": "A330-900neo", "name": "Working buttons and systems", "web": "doing", "fly": "doing", "rust": "done", "under": "3d-cockpit", "short": "Buttons 492/583", "note": "Web game: 492 of 583 controls react when pressed on the runway"},
+        {"plane": "A330-900neo", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "na"},
+        {"plane": "A330-900neo", "name": "Landing gear: correct wheels", "web": "done", "fly": "done", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "A330-900neo", "name": "Landing gear: real doors", "web": "no", "fly": "no", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -346,8 +374,10 @@
         {"plane": "A340-300", "name": "Updated 3D model", "web": "doing", "fly": "doing", "rust": "doing", "note": "Newer model, waiting for approval"},
         {"plane": "A340-300", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A340-300", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done", "note": "Web: each version as built (CRTs, ISIS, taxi camera); Rust: the A320 deck"},
-        {"plane": "A340-300", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done"},
-        {"plane": "A340-300", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"}
+        {"plane": "A340-300", "name": "Working buttons and systems", "web": "doing", "fly": "doing", "rust": "done", "under": "3d-cockpit", "short": "Buttons 492/583", "note": "Web game: 492 of 583 controls react when pressed on the runway"},
+        {"plane": "A340-300", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"},
+        {"plane": "A340-300", "name": "Landing gear: correct wheels", "web": "no", "fly": "no", "rust": "no", "under": "landing-gear", "short": "Wheels", "note": "Centre leg has 4 wheels, real one has 2"},
+        {"plane": "A340-300", "name": "Landing gear: real doors", "web": "no", "fly": "no", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -362,8 +392,10 @@
         {"plane": "A340-600", "name": "Updated 3D model", "web": "no", "fly": "no", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "A340-600", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A340-600", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done", "note": "Web: each version as built (CRTs, ISIS, taxi camera); Rust: the A320 deck"},
-        {"plane": "A340-600", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done"},
-        {"plane": "A340-600", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"}
+        {"plane": "A340-600", "name": "Working buttons and systems", "web": "doing", "fly": "doing", "rust": "done", "under": "3d-cockpit", "short": "Buttons 492/583", "note": "Web game: 492 of 583 controls react when pressed on the runway"},
+        {"plane": "A340-600", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"},
+        {"plane": "A340-600", "name": "Landing gear: correct wheels", "web": "done", "fly": "done", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "A340-600", "name": "Landing gear: real doors", "web": "no", "fly": "no", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -378,9 +410,11 @@
         {"plane": "A350-900", "name": "Updated 3D model", "web": "doing", "fly": "doing", "rust": "doing", "note": "Newer model, waiting for approval"},
         {"plane": "A350-900", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A350-900", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done"},
-        {"plane": "A350-900", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done"},
+        {"plane": "A350-900", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done", "under": "3d-cockpit", "short": "Buttons 722/722", "note": "Web game: all 722 controls react"},
         {"plane": "A350-900", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"},
-        {"plane": "A350-900", "name": "Own detailed 3D model with turning fans", "web": "done", "fly": "done", "rust": "done"}
+        {"plane": "A350-900", "name": "Own detailed 3D model with turning fans", "web": "done", "fly": "done", "rust": "done"},
+        {"plane": "A350-900", "name": "Landing gear: correct wheels", "web": "done", "fly": "done", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "A350-900", "name": "Landing gear: real doors", "web": "done", "fly": "done", "rust": "done", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -395,7 +429,9 @@
         {"plane": "A350-900ULR", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "A350-900ULR", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "A350-900ULR", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "done"},
-        {"plane": "A350-900ULR", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "A350-900ULR", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "A350-900ULR", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "A350-900ULR", "name": "Landing gear: real doors", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -409,8 +445,10 @@
         {"plane": "A350-1000", "name": "Own 3D model", "web": "no", "fly": "no", "rust": "no", "note": "Borrows a similar plane's model"},
         {"plane": "A350-1000", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A350-1000", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done"},
-        {"plane": "A350-1000", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done"},
-        {"plane": "A350-1000", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"}
+        {"plane": "A350-1000", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done", "under": "3d-cockpit", "short": "Buttons 722/722", "note": "Web game: all 722 controls react"},
+        {"plane": "A350-1000", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"},
+        {"plane": "A350-1000", "name": "Landing gear: correct wheels", "web": "done", "fly": "done", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "A350-1000", "name": "Landing gear: real doors", "web": "done", "fly": "done", "rust": "done", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -424,7 +462,9 @@
         {"plane": "A350-1000ULR", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "A350-1000ULR", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "A350-1000ULR", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "done"},
-        {"plane": "A350-1000ULR", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "A350-1000ULR", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "A350-1000ULR", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "A350-1000ULR", "name": "Landing gear: real doors", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -438,7 +478,9 @@
         {"plane": "A350-2000", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "A350-2000", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "A350-2000", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "done"},
-        {"plane": "A350-2000", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "A350-2000", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "A350-2000", "name": "Landing gear: correct wheels", "web": "unknown", "fly": "na", "rust": "unknown", "under": "landing-gear", "short": "Wheels", "note": "No real aircraft to compare with"},
+        {"plane": "A350-2000", "name": "Landing gear: real doors", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -452,7 +494,9 @@
         {"plane": "A350-20000", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "A350-20000", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "A350-20000", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "done"},
-        {"plane": "A350-20000", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "A350-20000", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "A350-20000", "name": "Landing gear: correct wheels", "web": "unknown", "fly": "na", "rust": "unknown", "under": "landing-gear", "short": "Wheels", "note": "No real aircraft to compare with"},
+        {"plane": "A350-20000", "name": "Landing gear: real doors", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -467,8 +511,10 @@
         {"plane": "A380-800", "name": "Updated 3D model", "web": "doing", "fly": "doing", "rust": "doing", "note": "Newer model, waiting for approval"},
         {"plane": "A380-800", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A380-800", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done"},
-        {"plane": "A380-800", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done"},
-        {"plane": "A380-800", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"}
+        {"plane": "A380-800", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done", "under": "3d-cockpit", "short": "Buttons 733/733", "note": "Web game: all 733 controls react"},
+        {"plane": "A380-800", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"},
+        {"plane": "A380-800", "name": "Landing gear: correct wheels", "web": "done", "fly": "done", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "A380-800", "name": "Landing gear: real doors", "web": "no", "fly": "no", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -479,7 +525,9 @@
       "features": [
         {"plane": "707-120", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "707-120", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "707-120", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "707-120", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "707-120", "name": "Landing gear: correct wheels", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Wheels", "note": "Has a centre leg the real one does not"},
+        {"plane": "707-120", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -490,7 +538,9 @@
       "features": [
         {"plane": "707-320B", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "707-320B", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "707-320B", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "707-320B", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "707-320B", "name": "Landing gear: correct wheels", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Wheels", "note": "Has a centre leg the real one does not"},
+        {"plane": "707-320B", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -504,7 +554,9 @@
         {"plane": "720", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "720", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "720", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "720", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "720", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "720", "name": "Landing gear: correct wheels", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Wheels", "note": "Has a centre leg the real one does not"},
+        {"plane": "720", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -519,7 +571,9 @@
         {"plane": "727-100", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "727-100", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "727-100", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "727-100", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "727-100", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "727-100", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "727-100", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -534,7 +588,9 @@
         {"plane": "727-200", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "727-200", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "727-200", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "727-200", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "727-200", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "727-200", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "727-200", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -546,7 +602,9 @@
       "features": [
         {"plane": "737 MAX 8", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "737 MAX 8", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "737 MAX 8", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "737 MAX 8", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "737 MAX 8", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "737 MAX 8", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -559,7 +617,9 @@
         {"plane": "737 MAX 9", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "737 MAX 9", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "737 MAX 9", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
-        {"plane": "737 MAX 9", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "737 MAX 9", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "737 MAX 9", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "737 MAX 9", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -571,7 +631,9 @@
       "features": [
         {"plane": "737-200", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "737-200", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "737-200", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "737-200", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "737-200", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "737-200", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -583,7 +645,9 @@
       "features": [
         {"plane": "737-300", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "737-300", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "737-300", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "737-300", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "737-300", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "737-300", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -599,7 +663,9 @@
         {"plane": "737-700", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "737-700", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "737-700", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "737-700", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "737-700", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "737-700", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "737-700", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -615,7 +681,9 @@
         {"plane": "737-800", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "737-800", "name": "Realistic 3D cockpit", "web": "no", "fly": "no", "rust": "done"},
         {"plane": "737-800", "name": "Working buttons and systems", "web": "no", "fly": "no", "rust": "unknown"},
-        {"plane": "737-800", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"}
+        {"plane": "737-800", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"},
+        {"plane": "737-800", "name": "Landing gear: correct wheels", "web": "done", "fly": "done", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "737-800", "name": "Landing gear: real doors", "web": "no", "fly": "no", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -627,7 +695,9 @@
       "features": [
         {"plane": "717-200", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "717-200", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "717-200", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "717-200", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "717-200", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "717-200", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -640,7 +710,9 @@
         {"plane": "757-200", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "757-200", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "757-200", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
-        {"plane": "757-200", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "757-200", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "757-200", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "757-200", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -655,7 +727,9 @@
         {"plane": "767-200", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "767-200", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "767-200", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "767-200", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "767-200", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "767-200", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "767-200", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -671,7 +745,9 @@
         {"plane": "767-300ER", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "767-300ER", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "767-300ER", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "767-300ER", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "767-300ER", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "767-300ER", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "767-300ER", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -687,7 +763,9 @@
         {"plane": "747-8I", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "747-8I", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "747-8I", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "747-8I", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "747-8I", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "747-8I", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "747-8I", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -702,7 +780,9 @@
         {"plane": "747-100", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "747-100", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "747-100", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "747-100", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "747-100", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "747-100", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "747-100", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -717,7 +797,9 @@
         {"plane": "747-200B", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "747-200B", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "747-200B", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "747-200B", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "747-200B", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "747-200B", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "747-200B", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -733,7 +815,9 @@
         {"plane": "747-400", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "747-400", "name": "Realistic 3D cockpit", "web": "no", "fly": "no", "rust": "done"},
         {"plane": "747-400", "name": "Working buttons and systems", "web": "no", "fly": "no", "rust": "unknown"},
-        {"plane": "747-400", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"}
+        {"plane": "747-400", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"},
+        {"plane": "747-400", "name": "Landing gear: correct wheels", "web": "done", "fly": "done", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "747-400", "name": "Landing gear: real doors", "web": "no", "fly": "no", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -748,7 +832,9 @@
         {"plane": "747SP", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "747SP", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "747SP", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "747SP", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "747SP", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "747SP", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "747SP", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -763,7 +849,9 @@
         {"plane": "777-9", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "777-9", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "777-9", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "777-9", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "777-9", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "777-9", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "777-9", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -779,7 +867,9 @@
         {"plane": "777-200ER", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "777-200ER", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "777-200ER", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "777-200ER", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "777-200ER", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "777-200ER", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "777-200ER", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -795,7 +885,9 @@
         {"plane": "777-300ER", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "777-300ER", "name": "Realistic 3D cockpit", "web": "no", "fly": "no", "rust": "done"},
         {"plane": "777-300ER", "name": "Working buttons and systems", "web": "no", "fly": "no", "rust": "unknown"},
-        {"plane": "777-300ER", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"}
+        {"plane": "777-300ER", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"},
+        {"plane": "777-300ER", "name": "Landing gear: correct wheels", "web": "done", "fly": "done", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "777-300ER", "name": "Landing gear: real doors", "web": "no", "fly": "no", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -811,7 +903,9 @@
         {"plane": "787-8", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "787-8", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "787-8", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "787-8", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "787-8", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "787-8", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "787-8", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -827,7 +921,9 @@
         {"plane": "787-9", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "787-9", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "787-9", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "787-9", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "787-9", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "787-9", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "787-9", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -843,7 +939,9 @@
         {"plane": "787-10", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "787-10", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "787-10", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "787-10", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "787-10", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "787-10", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "787-10", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -854,7 +952,9 @@
       "features": [
         {"plane": "Douglas DC-8-50", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Douglas DC-8-50", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "Douglas DC-8-50", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Douglas DC-8-50", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Douglas DC-8-50", "name": "Landing gear: correct wheels", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Wheels", "note": "Has a centre leg the real one does not"},
+        {"plane": "Douglas DC-8-50", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -865,7 +965,9 @@
       "features": [
         {"plane": "Douglas DC-8-63", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Douglas DC-8-63", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "Douglas DC-8-63", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Douglas DC-8-63", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Douglas DC-8-63", "name": "Landing gear: correct wheels", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Wheels", "note": "Has a centre leg the real one does not"},
+        {"plane": "Douglas DC-8-63", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -876,7 +978,9 @@
       "features": [
         {"plane": "Douglas DC-9-30", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Douglas DC-9-30", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "Douglas DC-9-30", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Douglas DC-9-30", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Douglas DC-9-30", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Douglas DC-9-30", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -887,7 +991,9 @@
       "features": [
         {"plane": "Douglas DC-9-50", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Douglas DC-9-50", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "Douglas DC-9-50", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Douglas DC-9-50", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Douglas DC-9-50", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Douglas DC-9-50", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -899,7 +1005,9 @@
         {"plane": "McDonnell Douglas DC-10-10", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "McDonnell Douglas DC-10-10", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "McDonnell Douglas DC-10-10", "name": "Updated 3D model", "web": "doing", "fly": "na", "rust": "doing", "note": "Newer model, waiting for approval"},
-        {"plane": "McDonnell Douglas DC-10-10", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "McDonnell Douglas DC-10-10", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "McDonnell Douglas DC-10-10", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "McDonnell Douglas DC-10-10", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -911,7 +1019,9 @@
         {"plane": "McDonnell Douglas DC-10-30", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "McDonnell Douglas DC-10-30", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "McDonnell Douglas DC-10-30", "name": "Updated 3D model", "web": "doing", "fly": "na", "rust": "doing", "note": "Newer model, waiting for approval"},
-        {"plane": "McDonnell Douglas DC-10-30", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "McDonnell Douglas DC-10-30", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "McDonnell Douglas DC-10-30", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "McDonnell Douglas DC-10-30", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -923,7 +1033,9 @@
       "features": [
         {"plane": "McDonnell Douglas MD-11", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "McDonnell Douglas MD-11", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "McDonnell Douglas MD-11", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "McDonnell Douglas MD-11", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "McDonnell Douglas MD-11", "name": "Landing gear: correct wheels", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Wheels", "note": "Needs 4-wheel main legs and a 2-wheel centre leg"},
+        {"plane": "McDonnell Douglas MD-11", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -934,7 +1046,9 @@
       "features": [
         {"plane": "McDonnell Douglas MD-81", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "McDonnell Douglas MD-81", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "McDonnell Douglas MD-81", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "McDonnell Douglas MD-81", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "McDonnell Douglas MD-81", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "McDonnell Douglas MD-81", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -945,7 +1059,9 @@
       "features": [
         {"plane": "McDonnell Douglas MD-82", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "McDonnell Douglas MD-82", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "McDonnell Douglas MD-82", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "McDonnell Douglas MD-82", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "McDonnell Douglas MD-82", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "McDonnell Douglas MD-82", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -961,7 +1077,9 @@
         {"plane": "Embraer E170", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Embraer E170", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Embraer E170", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "Embraer E170", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "Embraer E170", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "Embraer E170", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Embraer E170", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -975,7 +1093,9 @@
         {"plane": "Embraer E175", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Embraer E175", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Embraer E175", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "Embraer E175", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "Embraer E175", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "Embraer E175", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Embraer E175", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -991,7 +1111,9 @@
         {"plane": "Embraer E190", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Embraer E190", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Embraer E190", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "Embraer E190", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "Embraer E190", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "Embraer E190", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Embraer E190", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1006,7 +1128,9 @@
         {"plane": "Embraer E190-E2", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Embraer E190-E2", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Embraer E190-E2", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "Embraer E190-E2", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "Embraer E190-E2", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "Embraer E190-E2", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Embraer E190-E2", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1021,7 +1145,9 @@
         {"plane": "Embraer E195", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Embraer E195", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Embraer E195", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "Embraer E195", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "Embraer E195", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "Embraer E195", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Embraer E195", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1036,7 +1162,9 @@
         {"plane": "Embraer E195-E2", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Embraer E195-E2", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Embraer E195-E2", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "Embraer E195-E2", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "Embraer E195-E2", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "Embraer E195-E2", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Embraer E195-E2", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1047,7 +1175,9 @@
       "features": [
         {"plane": "Embraer EMB 110 Bandeirante", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Embraer EMB 110 Bandeirante", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "Embraer EMB 110 Bandeirante", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Embraer EMB 110 Bandeirante", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Embraer EMB 110 Bandeirante", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Embraer EMB 110 Bandeirante", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1058,7 +1188,9 @@
       "features": [
         {"plane": "Embraer EMB 120 Brasília", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Embraer EMB 120 Brasília", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "Embraer EMB 120 Brasília", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Embraer EMB 120 Brasília", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Embraer EMB 120 Brasília", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Embraer EMB 120 Brasília", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1073,7 +1205,9 @@
         {"plane": "Embraer ERJ 145", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Embraer ERJ 145", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Embraer ERJ 145", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "Embraer ERJ 145", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "Embraer ERJ 145", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "Embraer ERJ 145", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Embraer ERJ 145", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1088,7 +1222,9 @@
         {"plane": "Bombardier CRJ200", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Bombardier CRJ200", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Bombardier CRJ200", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "Bombardier CRJ200", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "Bombardier CRJ200", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "Bombardier CRJ200", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Bombardier CRJ200", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1104,7 +1240,9 @@
         {"plane": "Bombardier CRJ700", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Bombardier CRJ700", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Bombardier CRJ700", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "Bombardier CRJ700", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "Bombardier CRJ700", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "Bombardier CRJ700", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Bombardier CRJ700", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1120,7 +1258,9 @@
         {"plane": "Bombardier CRJ900", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Bombardier CRJ900", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Bombardier CRJ900", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "Bombardier CRJ900", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "Bombardier CRJ900", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "Bombardier CRJ900", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Bombardier CRJ900", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1135,7 +1275,9 @@
         {"plane": "Bombardier Global 7500", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "Bombardier Global 7500", "name": "Realistic 3D cockpit", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Bombardier Global 7500", "name": "Working buttons and systems", "web": "no", "fly": "no", "rust": "no"},
-        {"plane": "Bombardier Global 7500", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"}
+        {"plane": "Bombardier Global 7500", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"},
+        {"plane": "Bombardier Global 7500", "name": "Landing gear: correct wheels", "web": "done", "fly": "done", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Bombardier Global 7500", "name": "Landing gear: real doors", "web": "no", "fly": "no", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1149,7 +1291,9 @@
         {"plane": "Canadair CRJ100", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Canadair CRJ100", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Canadair CRJ100", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "Canadair CRJ100", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "Canadair CRJ100", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "Canadair CRJ100", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Canadair CRJ100", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1165,7 +1309,9 @@
         {"plane": "Dash 8-400", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "Dash 8-400", "name": "Realistic 3D cockpit", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Dash 8-400", "name": "Working buttons and systems", "web": "no", "fly": "no", "rust": "no"},
-        {"plane": "Dash 8-400", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"}
+        {"plane": "Dash 8-400", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"},
+        {"plane": "Dash 8-400", "name": "Landing gear: correct wheels", "web": "done", "fly": "done", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Dash 8-400", "name": "Landing gear: real doors", "web": "no", "fly": "no", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1176,7 +1322,9 @@
       "features": [
         {"plane": "DHC Dash 7", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "DHC Dash 7", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "DHC Dash 7", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "DHC Dash 7", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "DHC Dash 7", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "DHC Dash 7", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1187,7 +1335,9 @@
       "features": [
         {"plane": "DHC Dash 8-100", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "DHC Dash 8-100", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "DHC Dash 8-100", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "DHC Dash 8-100", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "DHC Dash 8-100", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "DHC Dash 8-100", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1198,7 +1348,9 @@
       "features": [
         {"plane": "DHC-6 Twin Otter", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "DHC-6 Twin Otter", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "DHC-6 Twin Otter", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "DHC-6 Twin Otter", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "DHC-6 Twin Otter", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "DHC-6 Twin Otter", "name": "Landing gear: real doors", "web": "na", "fly": "na", "rust": "na", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1210,7 +1362,9 @@
         {"plane": "DHC-6 Twin Otter 400", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "DHC-6 Twin Otter 400", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "DHC-6 Twin Otter 400", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
-        {"plane": "DHC-6 Twin Otter 400", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "DHC-6 Twin Otter 400", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "DHC-6 Twin Otter 400", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "DHC-6 Twin Otter 400", "name": "Landing gear: real doors", "web": "na", "fly": "na", "rust": "na", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1221,7 +1375,9 @@
       "features": [
         {"plane": "Avro RJ100", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Avro RJ100", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "Avro RJ100", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Avro RJ100", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Avro RJ100", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Avro RJ100", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1232,7 +1388,9 @@
       "features": [
         {"plane": "BAC One-Eleven 200", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "BAC One-Eleven 200", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "BAC One-Eleven 200", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "BAC One-Eleven 200", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "BAC One-Eleven 200", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "BAC One-Eleven 200", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1244,7 +1402,9 @@
         {"plane": "BAe 146-200", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "BAe 146-200", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "BAe 146-200", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
-        {"plane": "BAe 146-200", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "BAe 146-200", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "BAe 146-200", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "BAe 146-200", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1256,7 +1416,9 @@
       "features": [
         {"plane": "Fokker 70", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Fokker 70", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "Fokker 70", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Fokker 70", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Fokker 70", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Fokker 70", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1268,7 +1430,9 @@
       "features": [
         {"plane": "Fokker 100", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Fokker 100", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "Fokker 100", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Fokker 100", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Fokker 100", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Fokker 100", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1279,7 +1443,9 @@
       "features": [
         {"plane": "Fokker F28 Fellowship", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Fokker F28 Fellowship", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "Fokker F28 Fellowship", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Fokker F28 Fellowship", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Fokker F28 Fellowship", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Fokker F28 Fellowship", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1290,7 +1456,9 @@
       "features": [
         {"plane": "Sukhoi Superjet 100", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Sukhoi Superjet 100", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "Sukhoi Superjet 100", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Sukhoi Superjet 100", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Sukhoi Superjet 100", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Sukhoi Superjet 100", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1301,7 +1469,9 @@
       "features": [
         {"plane": "Tupolev Tu-134", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Tupolev Tu-134", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "Tupolev Tu-134", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Tupolev Tu-134", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Tupolev Tu-134", "name": "Landing gear: correct wheels", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Wheels", "note": "Main legs need 4 wheels, not 2"},
+        {"plane": "Tupolev Tu-134", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1312,7 +1482,9 @@
       "features": [
         {"plane": "VFW-Fokker 614", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "VFW-Fokker 614", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "VFW-Fokker 614", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "VFW-Fokker 614", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "VFW-Fokker 614", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "VFW-Fokker 614", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1323,7 +1495,9 @@
       "features": [
         {"plane": "Yakovlev Yak-40", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Yakovlev Yak-40", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "Yakovlev Yak-40", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Yakovlev Yak-40", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Yakovlev Yak-40", "name": "Landing gear: correct wheels", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Wheels", "note": "Main legs need 1 wheel, not 2"},
+        {"plane": "Yakovlev Yak-40", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1337,7 +1511,9 @@
         {"plane": "ATR 42-300", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "ATR 42-300", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "ATR 42-300", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "ATR 42-300", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "ATR 42-300", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "ATR 42-300", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "ATR 42-300", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1352,7 +1528,9 @@
         {"plane": "ATR 42-600", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "ATR 42-600", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "ATR 42-600", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "ATR 42-600", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "ATR 42-600", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "ATR 42-600", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "ATR 42-600", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1366,7 +1544,9 @@
         {"plane": "ATR 72-500", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "ATR 72-500", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "ATR 72-500", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "ATR 72-500", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "ATR 72-500", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "ATR 72-500", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "ATR 72-500", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1380,7 +1560,9 @@
         {"plane": "ATR 72-600", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "ATR 72-600", "name": "Realistic 3D cockpit", "web": "no", "fly": "no", "rust": "done"},
         {"plane": "ATR 72-600", "name": "Working buttons and systems", "web": "no", "fly": "no", "rust": "unknown"},
-        {"plane": "ATR 72-600", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"}
+        {"plane": "ATR 72-600", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"},
+        {"plane": "ATR 72-600", "name": "Landing gear: correct wheels", "web": "done", "fly": "done", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "ATR 72-600", "name": "Landing gear: real doors", "web": "no", "fly": "no", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1392,7 +1574,9 @@
         {"plane": "Beechcraft 1900D", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Beechcraft 1900D", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Beechcraft 1900D", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
-        {"plane": "Beechcraft 1900D", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Beechcraft 1900D", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Beechcraft 1900D", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Beechcraft 1900D", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1406,7 +1590,9 @@
         {"plane": "Bristol Britannia 310", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Bristol Britannia 310", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Bristol Britannia 310", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "Bristol Britannia 310", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "Bristol Britannia 310", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "Bristol Britannia 310", "name": "Landing gear: correct wheels", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Wheels", "note": "Main legs need 4 wheels, not 2"},
+        {"plane": "Bristol Britannia 310", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1418,7 +1604,9 @@
         {"plane": "Dornier 228NG", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Dornier 228NG", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Dornier 228NG", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
-        {"plane": "Dornier 228NG", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Dornier 228NG", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Dornier 228NG", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Dornier 228NG", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1429,7 +1617,9 @@
       "features": [
         {"plane": "Dornier 328", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Dornier 328", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "Dornier 328", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Dornier 328", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Dornier 328", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Dornier 328", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1440,7 +1630,9 @@
       "features": [
         {"plane": "Fokker 50", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Fokker 50", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "Fokker 50", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Fokker 50", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Fokker 50", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Fokker 50", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1454,7 +1646,9 @@
         {"plane": "Fokker F27 Friendship", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Fokker F27 Friendship", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Fokker F27 Friendship", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "Fokker F27 Friendship", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "Fokker F27 Friendship", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "Fokker F27 Friendship", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Fokker F27 Friendship", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1468,7 +1662,9 @@
         {"plane": "Hawker Siddeley HS 748", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Hawker Siddeley HS 748", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Hawker Siddeley HS 748", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "Hawker Siddeley HS 748", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "Hawker Siddeley HS 748", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "Hawker Siddeley HS 748", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Hawker Siddeley HS 748", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1482,7 +1678,9 @@
         {"plane": "Ilyushin Il-18", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Ilyushin Il-18", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Ilyushin Il-18", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "Ilyushin Il-18", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "Ilyushin Il-18", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "Ilyushin Il-18", "name": "Landing gear: correct wheels", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Wheels", "note": "Main legs need 4 wheels, not 2"},
+        {"plane": "Ilyushin Il-18", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1496,7 +1694,9 @@
         {"plane": "Lockheed L-188 Electra", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Lockheed L-188 Electra", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Lockheed L-188 Electra", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "Lockheed L-188 Electra", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "Lockheed L-188 Electra", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "Lockheed L-188 Electra", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Lockheed L-188 Electra", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1510,7 +1710,9 @@
         {"plane": "NAMC YS-11", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "NAMC YS-11", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "NAMC YS-11", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "NAMC YS-11", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "NAMC YS-11", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "NAMC YS-11", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "NAMC YS-11", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1522,7 +1724,9 @@
         {"plane": "Saab 340B", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Saab 340B", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Saab 340B", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
-        {"plane": "Saab 340B", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Saab 340B", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Saab 340B", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Saab 340B", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1534,7 +1738,9 @@
         {"plane": "Saab 2000", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Saab 2000", "name": "Own 3D model", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Saab 2000", "name": "Updated 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Older automatic model, not approved yet"},
-        {"plane": "Saab 2000", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Saab 2000", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Saab 2000", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Saab 2000", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1548,7 +1754,9 @@
         {"plane": "Tupolev Tu-114", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Tupolev Tu-114", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Tupolev Tu-114", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "Tupolev Tu-114", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "Tupolev Tu-114", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "Tupolev Tu-114", "name": "Landing gear: correct wheels", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Wheels", "note": "Main legs need more than 2 wheels"},
+        {"plane": "Tupolev Tu-114", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1562,7 +1770,9 @@
         {"plane": "Vickers Viscount 700", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Vickers Viscount 700", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Vickers Viscount 700", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "Vickers Viscount 700", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "Vickers Viscount 700", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "Vickers Viscount 700", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Vickers Viscount 700", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1578,7 +1788,9 @@
         {"plane": "Aérospatiale/BAC Concorde", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "Aérospatiale/BAC Concorde", "name": "Realistic 3D cockpit", "web": "no", "fly": "no", "rust": "done"},
         {"plane": "Aérospatiale/BAC Concorde", "name": "Working buttons and systems", "web": "no", "fly": "no", "rust": "unknown"},
-        {"plane": "Aérospatiale/BAC Concorde", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"}
+        {"plane": "Aérospatiale/BAC Concorde", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"},
+        {"plane": "Aérospatiale/BAC Concorde", "name": "Landing gear: correct wheels", "web": "done", "fly": "done", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Aérospatiale/BAC Concorde", "name": "Landing gear: real doors", "web": "no", "fly": "no", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1592,7 +1804,9 @@
         {"plane": "Tupolev Tu-144", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Tupolev Tu-144", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Tupolev Tu-144", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "Tupolev Tu-144", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "Tupolev Tu-144", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "Tupolev Tu-144", "name": "Landing gear: correct wheels", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Wheels", "note": "Main legs need 8 wheels, not 4"},
+        {"plane": "Tupolev Tu-144", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1606,7 +1820,9 @@
         {"plane": "Convair CV-340", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Convair CV-340", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Convair CV-340", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "Convair CV-340", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "Convair CV-340", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "Convair CV-340", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Convair CV-340", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1622,7 +1838,9 @@
         {"plane": "Douglas DC-3", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "Douglas DC-3", "name": "Realistic 3D cockpit", "web": "no", "fly": "no", "rust": "done"},
         {"plane": "Douglas DC-3", "name": "Working buttons and systems", "web": "no", "fly": "no", "rust": "unknown"},
-        {"plane": "Douglas DC-3", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"}
+        {"plane": "Douglas DC-3", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"},
+        {"plane": "Douglas DC-3", "name": "Landing gear: correct wheels", "web": "done", "fly": "done", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Douglas DC-3", "name": "Landing gear: real doors", "web": "no", "fly": "no", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1636,7 +1854,9 @@
         {"plane": "Douglas DC-4", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Douglas DC-4", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Douglas DC-4", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "Douglas DC-4", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "Douglas DC-4", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "Douglas DC-4", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Douglas DC-4", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1650,7 +1870,9 @@
         {"plane": "Douglas DC-6B", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Douglas DC-6B", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Douglas DC-6B", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "Douglas DC-6B", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "Douglas DC-6B", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "Douglas DC-6B", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Douglas DC-6B", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1664,7 +1886,9 @@
         {"plane": "Douglas DC-7C Seven Seas", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Douglas DC-7C Seven Seas", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Douglas DC-7C Seven Seas", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "Douglas DC-7C Seven Seas", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "Douglas DC-7C Seven Seas", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "Douglas DC-7C Seven Seas", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Douglas DC-7C Seven Seas", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1680,7 +1904,9 @@
         {"plane": "Junkers Ju 52/3m", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "Junkers Ju 52/3m", "name": "Realistic 3D cockpit", "web": "no", "fly": "no", "rust": "done"},
         {"plane": "Junkers Ju 52/3m", "name": "Working buttons and systems", "web": "no", "fly": "no", "rust": "unknown"},
-        {"plane": "Junkers Ju 52/3m", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"}
+        {"plane": "Junkers Ju 52/3m", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"},
+        {"plane": "Junkers Ju 52/3m", "name": "Landing gear: correct wheels", "web": "done", "fly": "done", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Junkers Ju 52/3m", "name": "Landing gear: real doors", "web": "na", "fly": "na", "rust": "na", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1694,7 +1920,9 @@
         {"plane": "Lockheed L-1049G Super Constellation", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
         {"plane": "Lockheed L-1049G Super Constellation", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
         {"plane": "Lockheed L-1049G Super Constellation", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
-        {"plane": "Lockheed L-1049G Super Constellation", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"}
+        {"plane": "Lockheed L-1049G Super Constellation", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
+        {"plane": "Lockheed L-1049G Super Constellation", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Lockheed L-1049G Super Constellation", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1706,7 +1934,9 @@
       "features": [
         {"plane": "COMAC C919", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "COMAC C919", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "COMAC C919", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "COMAC C919", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "COMAC C919", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "COMAC C919", "name": "Landing gear: real doors", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1717,7 +1947,9 @@
       "features": [
         {"plane": "Convair 880", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Convair 880", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "Convair 880", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Convair 880", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Convair 880", "name": "Landing gear: correct wheels", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Wheels", "note": "Has a centre leg the real one does not"},
+        {"plane": "Convair 880", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1728,7 +1960,9 @@
       "features": [
         {"plane": "de Havilland Comet 4", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "de Havilland Comet 4", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "de Havilland Comet 4", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "de Havilland Comet 4", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "de Havilland Comet 4", "name": "Landing gear: correct wheels", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Wheels", "note": "Has a centre leg the real one does not"},
+        {"plane": "de Havilland Comet 4", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1739,7 +1973,9 @@
       "features": [
         {"plane": "Hawker Siddeley Trident 1C", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Hawker Siddeley Trident 1C", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "Hawker Siddeley Trident 1C", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Hawker Siddeley Trident 1C", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Hawker Siddeley Trident 1C", "name": "Landing gear: correct wheels", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Wheels", "note": "Main legs need 4 wheels side by side"},
+        {"plane": "Hawker Siddeley Trident 1C", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1750,7 +1986,9 @@
       "features": [
         {"plane": "Ilyushin Il-62", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Ilyushin Il-62", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "Ilyushin Il-62", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Ilyushin Il-62", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Ilyushin Il-62", "name": "Landing gear: correct wheels", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Wheels", "note": "Main legs need 4 wheels, not 2"},
+        {"plane": "Ilyushin Il-62", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1761,7 +1999,9 @@
       "features": [
         {"plane": "Ilyushin Il-86", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Ilyushin Il-86", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "Ilyushin Il-86", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Ilyushin Il-86", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Ilyushin Il-86", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Ilyushin Il-86", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1772,7 +2012,9 @@
       "features": [
         {"plane": "Lockheed L-1011 TriStar", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Lockheed L-1011 TriStar", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "Lockheed L-1011 TriStar", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Lockheed L-1011 TriStar", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Lockheed L-1011 TriStar", "name": "Landing gear: correct wheels", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Wheels", "note": "Main legs need 4 wheels, not 6"},
+        {"plane": "Lockheed L-1011 TriStar", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1783,7 +2025,9 @@
       "features": [
         {"plane": "Sud Aviation Caravelle III", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Sud Aviation Caravelle III", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "Sud Aviation Caravelle III", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Sud Aviation Caravelle III", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Sud Aviation Caravelle III", "name": "Landing gear: correct wheels", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Wheels", "note": "Main legs need 4 wheels, not 2"},
+        {"plane": "Sud Aviation Caravelle III", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1794,7 +2038,9 @@
       "features": [
         {"plane": "Tupolev Tu-104A", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Tupolev Tu-104A", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "Tupolev Tu-104A", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Tupolev Tu-104A", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Tupolev Tu-104A", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "Tupolev Tu-104A", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1805,7 +2051,9 @@
       "features": [
         {"plane": "Tupolev Tu-154", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Tupolev Tu-154", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "Tupolev Tu-154", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Tupolev Tu-154", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Tupolev Tu-154", "name": "Landing gear: correct wheels", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Wheels", "note": "Main legs need 6 wheels, not 2"},
+        {"plane": "Tupolev Tu-154", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1816,7 +2064,9 @@
       "features": [
         {"plane": "Vickers VC10", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Vickers VC10", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
-        {"plane": "Vickers VC10", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"}
+        {"plane": "Vickers VC10", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
+        {"plane": "Vickers VC10", "name": "Landing gear: correct wheels", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Wheels", "note": "Main legs need 4 wheels, not 2"},
+        {"plane": "Vickers VC10", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     },
     {
@@ -1830,7 +2080,9 @@
         {"plane": "McDonnell Douglas F-15C Eagle", "name": "Own 3D model", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "McDonnell Douglas F-15C Eagle", "name": "Updated 3D model", "web": "doing", "fly": "doing", "rust": "doing", "note": "Newer model, waiting for approval"},
         {"plane": "McDonnell Douglas F-15C Eagle", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
-        {"plane": "McDonnell Douglas F-15C Eagle", "name": "Afterburner flames", "web": "done", "fly": "done", "rust": "done"}
+        {"plane": "McDonnell Douglas F-15C Eagle", "name": "Afterburner flames", "web": "done", "fly": "done", "rust": "done"},
+        {"plane": "McDonnell Douglas F-15C Eagle", "name": "Landing gear: correct wheels", "web": "done", "fly": "done", "rust": "done", "under": "landing-gear", "short": "Wheels"},
+        {"plane": "McDonnell Douglas F-15C Eagle", "name": "Landing gear: real doors", "web": "no", "fly": "no", "rust": "no", "under": "landing-gear", "short": "Doors"}
       ]
     }
   ]

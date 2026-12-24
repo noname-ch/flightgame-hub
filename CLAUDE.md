@@ -51,3 +51,5 @@ many of its rows are `done`. So split big features into rows a player would noti
   for anything done in Fly it yourself.
 - A plane with its own 3D model also has the row "Updated 3D model" (it hangs under "3D model"). A model made or converted
   automatically is not finished: set it `done` only when the owner has approved that model, until then `doing` or `no`.
+- A row with `"under": "3d-cockpit"` or `"landing-gear"` hangs on that bubble of its plane. Every plane has
+  "Landing gear: correct wheels" and "Landing gear: real doors". Button counts stand in the row's `short` and `note`.
