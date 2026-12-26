@@ -74,7 +74,8 @@
         {"name": "Films from the game behind the main menu", "web": "done", "fly": "na", "rust": "done", "topic": "Menu", "short": "Menu films"},
         {"name": "One look: same menu, colours and fonts in the web game and the Rust app", "web": "done", "fly": "na", "rust": "done", "topic": "Menu", "short": "One look"},
         {"name": "Landing gear with real doors, folding legs and hydraulics (A318, A319, A320, A320neo, A350)", "web": "done", "fly": "done", "rust": "done", "topic": "Aircraft", "short": "Gear doors"},
-        {"name": "Roads: asphalt, road markings, tracks and bridges", "web": "done", "fly": "done", "rust": "done", "topic": "Landscape", "short": "Roads"}
+        {"name": "Roads: asphalt, road markings, tracks and bridges", "web": "done", "fly": "done", "rust": "done", "topic": "Landscape", "short": "Roads"},
+        {"name": "Life at the gates: moving jet bridges, baggage trains, floodlights", "web": "done", "fly": "done", "rust": "no", "topic": "Landscape", "short": "Gates come alive"}
       ]
     },
     {
@@ -117,7 +118,8 @@
         {"name": "Speed-up button in flight (up to 16 times)", "web": "done", "fly": "no", "rust": "done", "topic": "Flying", "short": "Speed-up"},
         {"name": "A350 cockpit: every button works (fires, APU, smoke, circuit breakers, radios, calls; the A380 too)", "web": "done", "fly": "no", "rust": "done", "topic": "A350 cockpit", "short": "Every button works", "planes": ["A350-900", "A350-1000", "A380-800"]},
         {"name": "Replays: watch your flights again like a film, six cameras, a timeline of what happened", "web": "done", "fly": "no", "rust": "done", "topic": "Flying", "short": "Replays"},
-        {"name": "A350 / A380 cockpit: Instructions app on the tablet (cold start, MCDU, take-off, landing, shutdown) that marks the next button", "web": "done", "fly": "no", "rust": "done", "topic": "A350 cockpit", "short": "Instructions", "planes": ["A350-900", "A350-1000", "A380-800"]}
+        {"name": "A350 / A380 cockpit: Instructions app on the tablet (cold start, MCDU, take-off, landing, shutdown) that marks the next button", "web": "done", "fly": "no", "rust": "done", "topic": "A350 cockpit", "short": "Instructions", "planes": ["A350-900", "A350-1000", "A380-800"]},
+        {"name": "Ground control: a free stand after landing, green lights to it, docking display", "web": "done", "fly": "done", "rust": "no", "topic": "Flying", "short": "Ground control"}
       ]
     },
     {
