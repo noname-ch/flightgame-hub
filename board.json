@@ -29,7 +29,9 @@
         {"name": "Real-world weather: real climate and seasons, fronts, hurricanes, live weather", "web": "done", "fly": "no", "rust": "done", "topic": "World", "short": "Real climate"},
         {"name": "Weather window (F4): set the weather in one area, any time, also mid flight", "web": "done", "fly": "no", "rust": "done", "topic": "World", "short": "Weather window"},
         {"name": "Main menu with three modes: Fly it yourself, Tycoon and Missions", "web": "done", "fly": "na", "rust": "done", "topic": "Playing", "short": "Main menu"},
-        {"name": "Several airlines side by side: load, copy, rename, import, export, delete with undo", "web": "no", "fly": "na", "rust": "done", "topic": "Business", "short": "Several airlines"}
+        {"name": "Several airlines side by side: load, copy, rename, import, export, delete with undo", "web": "no", "fly": "na", "rust": "done", "topic": "Business", "short": "Several airlines"},
+        {"name": "Cold start: batteries, APU and engines are yours to start", "web": "done", "fly": "no", "rust": "done", "topic": "Flying", "short": "Cold start"},
+        {"name": "Pick how far out the final approach starts", "web": "done", "fly": "done", "rust": "done", "topic": "Flying", "short": "Final distance"}
       ]
     },
     {
