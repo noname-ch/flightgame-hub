@@ -51,7 +51,7 @@
         {"name": "Prepare scenery: pick an area to load ahead, sharp and ready when you fly there", "web": "done", "fly": "done", "rust": "done", "topic": "Landscape", "short": "Prepare scenery"},
         {"name": "Aircraft position lights, beacons, strobes, landing lights (wing tip lights bend with the wing)", "web": "done", "fly": "done", "rust": "done", "topic": "Light", "short": "Aircraft lights"},
         {"name": "Buildings in every town and city", "web": "done", "fly": "unknown", "rust": "done", "topic": "Landscape", "short": "Towns"},
-        {"name": "Forests with trees", "web": "no", "fly": "no", "rust": "done", "topic": "Landscape", "short": "Forests"},
+        {"name": "Forests with trees", "web": "done", "fly": "done", "rust": "done", "topic": "Landscape", "short": "Forests"},
         {"name": "Local weather: single solid storms, patches of cloud, rain and fog", "web": "done", "fly": "done", "rust": "done", "topic": "Weather", "short": "Local storms"},
         {"name": "Cheap cloud style (Puffs)", "web": "no", "fly": "no", "rust": "done", "topic": "Weather", "short": "Puffs"},
         {"name": "Rain and snow drops on the windscreen", "web": "no", "fly": "no", "rust": "done", "topic": "Weather", "short": "Drops on the windscreen"},
@@ -73,7 +73,8 @@
         {"name": "Title screen and mission pictures taken in the game", "web": "done", "fly": "na", "rust": "done", "topic": "Menu", "short": "Menu pictures"},
         {"name": "Films from the game behind the main menu", "web": "done", "fly": "na", "rust": "done", "topic": "Menu", "short": "Menu films"},
         {"name": "One look: same menu, colours and fonts in the web game and the Rust app", "web": "done", "fly": "na", "rust": "done", "topic": "Menu", "short": "One look"},
-        {"name": "Landing gear with real doors, folding legs and hydraulics (A318, A319, A320, A320neo, A350)", "web": "done", "fly": "done", "rust": "done", "topic": "Aircraft", "short": "Gear doors"}
+        {"name": "Landing gear with real doors, folding legs and hydraulics (A318, A319, A320, A320neo, A350)", "web": "done", "fly": "done", "rust": "done", "topic": "Aircraft", "short": "Gear doors"},
+        {"name": "Roads: asphalt, road markings, tracks and bridges", "web": "done", "fly": "done", "rust": "done", "topic": "Landscape", "short": "Roads"}
       ]
     },
     {
