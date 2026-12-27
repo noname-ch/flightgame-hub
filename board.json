@@ -1132,8 +1132,8 @@
         {"plane": "Embraer E190-E2", "name": "In the game: flies in 3D with liveries", "web": "done", "fly": "na", "rust": "done"},
         {"plane": "Embraer E190-E2", "name": "Own 3D model", "web": "no", "fly": "na", "rust": "no", "note": "Borrows a similar plane's model"},
         {"plane": "Embraer E190-E2", "name": "Fly it yourself", "web": "no", "fly": "no", "rust": "no"},
-        {"plane": "Embraer E190-E2", "name": "Realistic 3D cockpit", "web": "na", "fly": "na", "rust": "done"},
-        {"plane": "Embraer E190-E2", "name": "Working buttons and systems", "web": "na", "fly": "na", "rust": "unknown"},
+        {"plane": "Embraer E190-E2", "name": "Realistic 3D cockpit", "web": "done", "fly": "na", "rust": "done"},
+        {"plane": "Embraer E190-E2", "name": "Working buttons and systems", "web": "done", "fly": "na", "rust": "unknown", "under": "3d-cockpit", "short": "Buttons 399/406", "note": "Web game: 399 of 406 controls react; the other 7 are sockets, talk buttons and an indicator light"},
         {"plane": "Embraer E190-E2", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "na", "fly": "na", "rust": "na"},
         {"plane": "Embraer E190-E2", "name": "Landing gear: correct wheels", "web": "done", "fly": "na", "rust": "done", "under": "landing-gear", "short": "Wheels"},
         {"plane": "Embraer E190-E2", "name": "Landing gear: real doors", "web": "no", "fly": "na", "rust": "no", "under": "landing-gear", "short": "Doors"}
