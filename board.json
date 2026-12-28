@@ -119,7 +119,8 @@
         {"name": "A350 cockpit: every button works (fires, APU, smoke, circuit breakers, radios, calls; the A380 too)", "web": "done", "fly": "no", "rust": "done", "topic": "A350 cockpit", "short": "Every button works", "planes": ["A350-900", "A350-1000", "A380-800"]},
         {"name": "Replays: watch your flights again like a film, six cameras, a timeline of what happened", "web": "done", "fly": "no", "rust": "done", "topic": "Flying", "short": "Replays"},
         {"name": "A350 / A380 cockpit: Instructions app on the tablet (cold start, MCDU, take-off, landing, shutdown) that marks the next button", "web": "done", "fly": "no", "rust": "done", "topic": "A350 cockpit", "short": "Instructions", "planes": ["A350-900", "A350-1000", "A380-800"]},
-        {"name": "Ground control: a free stand after landing, green lights to it, docking display", "web": "done", "fly": "done", "rust": "no", "topic": "Flying", "short": "Ground control"}
+        {"name": "Ground control: a free stand after landing, green lights to it, docking display", "web": "done", "fly": "done", "rust": "no", "topic": "Flying", "short": "Ground control"},
+        {"name": "Studio hangar at Zurich to taxi into: film stage, bar, lounge, workshop", "web": "done", "fly": "done", "rust": "no", "topic": "Flying", "short": "Studio hangar"}
       ]
     },
     {
