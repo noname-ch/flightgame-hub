@@ -84,7 +84,8 @@
       "pic": "img/sound.svg",
       "features": [
         {"name": "Engine sounds (synth + recorded) and the F6 mixer", "web": "done", "fly": "done", "rust": "done", "short": "Engines"},
-        {"name": "Cockpit sounds: real GPWS words, callouts, tones, cabin", "web": "done", "fly": "done", "rust": "no", "note": "Rust: callouts as text only. Per plane under Planes", "short": "Cockpit sounds"}
+        {"name": "Cockpit sounds: real GPWS words, callouts, tones, cabin", "web": "done", "fly": "done", "rust": "no", "note": "Rust: callouts as text only. Per plane under Planes", "short": "Cockpit sounds"},
+        {"name": "Doppler effect: planes rise and fall in pitch as they fly past", "web": "done", "fly": "done", "rust": "done", "short": "Doppler effect"}
       ]
     },
     {
