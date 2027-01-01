@@ -332,7 +332,7 @@
         {"plane": "A330-200", "name": "Updated 3D model", "web": "no", "fly": "no", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "A330-200", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A330-200", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done", "note": "Web: each version as built (CRTs, ISIS, taxi camera); Rust: the A320 deck"},
-        {"plane": "A330-200", "name": "Working buttons and systems", "web": "doing", "fly": "doing", "rust": "done", "under": "3d-cockpit", "short": "Buttons 492/583", "note": "Web game: 492 of 583 controls react when pressed on the runway"},
+        {"plane": "A330-200", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done", "under": "3d-cockpit", "short": "Buttons 583/583", "note": "Web game: its own overhead, middle panel, pedestal and third MCDU: 324 controls of its own and 259 of the A320's, all of them work"},
         {"plane": "A330-200", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "na"},
         {"plane": "A330-200", "name": "Landing gear: correct wheels", "web": "done", "fly": "done", "rust": "done", "under": "landing-gear", "short": "Wheels"},
         {"plane": "A330-200", "name": "Landing gear: real doors", "web": "no", "fly": "no", "rust": "no", "under": "landing-gear", "short": "Doors"}
@@ -350,7 +350,7 @@
         {"plane": "A330-300", "name": "Updated 3D model", "web": "no", "fly": "no", "rust": "no", "note": "Older automatic model, not approved yet"},
         {"plane": "A330-300", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A330-300", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done", "note": "Web: each version as built (CRTs, ISIS, taxi camera); Rust: the A320 deck"},
-        {"plane": "A330-300", "name": "Working buttons and systems", "web": "doing", "fly": "doing", "rust": "done", "under": "3d-cockpit", "short": "Buttons 492/583", "note": "Web game: 492 of 583 controls react when pressed on the runway"},
+        {"plane": "A330-300", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done", "under": "3d-cockpit", "short": "Buttons 583/583", "note": "Web game: its own overhead, middle panel, pedestal and third MCDU: 324 controls of its own and 259 of the A320's, all of them work"},
         {"plane": "A330-300", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "no"},
         {"plane": "A330-300", "name": "Landing gear: correct wheels", "web": "done", "fly": "done", "rust": "done", "under": "landing-gear", "short": "Wheels"},
         {"plane": "A330-300", "name": "Landing gear: real doors", "web": "no", "fly": "no", "rust": "no", "under": "landing-gear", "short": "Doors"}
@@ -367,7 +367,7 @@
         {"plane": "A330-900neo", "name": "Own 3D model", "web": "no", "fly": "no", "rust": "no", "note": "Borrows a similar plane's model"},
         {"plane": "A330-900neo", "name": "Fly it yourself", "web": "done", "fly": "done", "rust": "done"},
         {"plane": "A330-900neo", "name": "Realistic 3D cockpit", "web": "done", "fly": "done", "rust": "done", "note": "Web: each version as built (CRTs, ISIS, taxi camera); Rust: the A320 deck"},
-        {"plane": "A330-900neo", "name": "Working buttons and systems", "web": "doing", "fly": "doing", "rust": "done", "under": "3d-cockpit", "short": "Buttons 492/583", "note": "Web game: 492 of 583 controls react when pressed on the runway"},
+        {"plane": "A330-900neo", "name": "Working buttons and systems", "web": "done", "fly": "done", "rust": "done", "under": "3d-cockpit", "short": "Buttons 583/583", "note": "Web game: its own overhead, middle panel, pedestal and third MCDU: 324 controls of its own and 259 of the A320's, all of them work"},
         {"plane": "A330-900neo", "name": "Cockpit sounds: GPWS, callouts, warnings", "web": "done", "fly": "done", "rust": "na"},
         {"plane": "A330-900neo", "name": "Landing gear: correct wheels", "web": "done", "fly": "done", "rust": "done", "under": "landing-gear", "short": "Wheels"},
         {"plane": "A330-900neo", "name": "Landing gear: real doors", "web": "no", "fly": "no", "rust": "no", "under": "landing-gear", "short": "Doors"}
