@@ -32,7 +32,8 @@
         {"name": "Several airlines side by side: load, copy, rename, import, export, delete with undo", "web": "no", "fly": "na", "rust": "done", "topic": "Business", "short": "Several airlines"},
         {"name": "Cold start: batteries, APU and engines are yours to start", "web": "done", "fly": "no", "rust": "done", "topic": "Flying", "short": "Cold start"},
         {"name": "Pick how far out the final approach starts", "web": "done", "fly": "done", "rust": "done", "topic": "Flying", "short": "Final distance"},
-        {"name": "Live player counter on the main menu", "web": "done", "fly": "na", "rust": "no", "topic": "Playing", "short": "Player counter"}
+        {"name": "Live player counter on the main menu", "web": "done", "fly": "na", "rust": "no", "topic": "Playing", "short": "Player counter"},
+        {"name": "Community: accounts that keep your games, flown miles, two-week seasons", "web": "done", "fly": "na", "rust": "no", "topic": "Playing", "short": "Community"}
       ]
     },
     {
